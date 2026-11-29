@@ -320,7 +320,7 @@ title: 5일차 실습 B — 환율 상황판 · 독촉 워크플로 · 배포 ·
     <dt>어떻게 만들었나</dt><dd markdown>기본 원장을 앱과 같은 정제로 읽고, 앱의 판정 코드(`route()`)에 '템플릿 번호를 단계로 읽는' 해석을 더해 칸마다 다른 템플릿을 넣어 다시 판정했습니다 — 그다음 앱의 '이미 보낸 단계' 규칙은 그대로 적용.</dd>
     </dl>
 
-    [:material-download: 칸 영향표 받기](../downloads/day5/b4_tone_impact.md){ .md-button .md-button--primary download="b4_tone_impact.md" data-tf-open="2026-12-07T23:30:00Z" }
+    [:material-download: 칸 영향표 받기](../downloads/day5/b4_tone_impact.md){ .md-button .md-button--primary download="b4_tone_impact.md" }
 
 ??? prompt "도움 문장 — 바뀐 인보이스와 칸 영향표 견주기(Claude Code)"
 

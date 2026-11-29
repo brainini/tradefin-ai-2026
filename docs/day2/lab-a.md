@@ -377,7 +377,7 @@ title: 2일차 실습 A · 바이어 표 정제 파이프라인
     <dt>어떻게 만들었나</dt><dd markdown>'buyers_원본' · '환율_기준일' 시트에 `d2_start.xlsx`의 값을 **고치지 않고** 옮기고, 나머지는 모두 수식입니다(노란 칸 = 수식, 칸을 누르면 수식 막대에 보입니다). 통화는 표기 9가지 → 4종 대응표 + `VLOOKUP`, 결측 플래그는 `IF(OR(…=""))`, 중앙값은 대체 전 150행의 `MEDIAN`. 글자가 섞인 금액 13칸은 수식으로 숫자를 만들 수 없어 '글자 섞임'으로만 표시합니다 — 그래서 규칙을 문서로 정하고 스크립트로 고칩니다.</dd>
     </dl>
 
-    [:material-microsoft-excel: 엑셀 검산본 받기](../downloads/day2/d2_excel_check.xlsx){ .md-button .md-button--primary download data-tf-open="2026-11-30T23:30:00Z" }
+    [:material-microsoft-excel: 엑셀 검산본 받기](../downloads/day2/d2_excel_check.xlsx){ .md-button .md-button--primary download }
 
 !!! me "내가 할 일"
 

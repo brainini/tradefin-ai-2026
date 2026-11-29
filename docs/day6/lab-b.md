@@ -40,7 +40,7 @@ title: 6일차 실습 B — 증명하고, 남기고, 보여 준다
 
 ## 입력 파일 받기 {#files}
 
-팀 저장소에는 09:28에 받은 파일이 이미 있습니다 — **우리 카드 ROI 완성본**은 `labs/day6/roi_cards/roi_kpi_card{카드}.xlsx`에 들어와 있습니다(`get_day_files.py 6`이 받은 곳). 아래 카드의 'ROI 완성본'은 12/9 09:28에 저절로 열립니다. 양식(템플릿 · 점검표 · 기획서)은 지금 받을 수 있습니다.
+팀 저장소에는 09:28에 받은 파일이 이미 있습니다 — **우리 카드 ROI 완성본**은 `labs/day6/roi_cards/roi_kpi_card{카드}.xlsx`에 들어와 있습니다(`get_day_files.py 6`이 받은 곳). 아래 카드의 'ROI 완성본'과 양식(템플릿 · 점검표 · 기획서)은 이번 차수에는 처음부터 받을 수 있습니다.
 
 --8<-- "docs/_snippets/day6/files_lab-b_cards.md"
 
@@ -105,7 +105,7 @@ title: 6일차 실습 B — 증명하고, 남기고, 보여 준다
 
 ??? fix "파일이 labs/day6/roi_cards/에 없어요"
 
-    09:28 뒤에 `uv run python tools/get_day_files.py 6`을 한 번 더 실행합니다. 사이트 카드가 아직 잠겨 있으면 1–3분 뒤 새로 고칩니다.
+    `uv run python tools/get_day_files.py 6`을 한 번 더 실행합니다(이번 차수는 모든 파일이 처음부터 열려 있습니다).
 
 ### 5-2 가장 약한 가정 — 프롬프트 S5 (14:15–14:25) { #b-weak .step data-tool="R3 + 짝, ChatGPT, Claude" }
 

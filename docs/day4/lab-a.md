@@ -257,7 +257,7 @@ title: 4일차 실습 A — 한도 최적화와 스트레스 테스트
     <dt>어떻게 만들었나</dt><dd markdown>같은 CSV(`d4_start_scored` · `d4_params`)에서 생성 스크립트가 수식 · 이름 정의 · 해 찾기 모델을 채웠습니다. 수식 칸은 엑셀이 열 때 계산하므로 **파이썬으로 읽으면 비어 있습니다** — 그래서 A3-대조는 숫자가 저장된 칸(16_Compare D열)만 읽게 합니다.</dd>
     </dl>
 
-    [:material-microsoft-excel: 완성본 받기](../downloads/day4/d4_limit_model.xlsx){ .md-button .md-button--primary download data-tf-open="2026-12-06T23:30:00Z" }
+    [:material-microsoft-excel: 완성본 받기](../downloads/day4/d4_limit_model.xlsx){ .md-button .md-button--primary download }
 
 ??? prompt "프롬프트 A3-대조 — 엑셀판 같은 모델과 잠재가격 맞춰 보기(선택)"
 

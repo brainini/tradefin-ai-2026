@@ -55,7 +55,7 @@ title: 데이터
 | [6일차](day6/index.md) · 12/9(수) | `d6_crisis_pack.xlsx` · 위기 카드 · 양식(SOP · ROI · 기획서) | 팀: 저장소 `tradefin-kit-T{조}` **`v1.0` 릴리스** / 개인: `d6_plan__T{조}-{번호}.docx` · `d6_roi__T{조}-{번호}.xlsx` · 사후 진단(비공개 폼) | – |
 
 - **제출 파일 이름 규칙**: `{파일}__T{조}-{번호}.{확장자}` — 밑줄 두 개, 대문자 T, 번호는 두 자리(예: 2조 7번 → `plan_draft__T2-07.docx` — 1–5일차 실습 결과는 내 저장소에 push · PR하므로 이 이름을 쓰지 않고, 비공개 폼으로 내는 기획서만 이 이름을 씁니다).
-- 각 일차의 받을 파일은 그날 쪽의 **파일 받기** 카드에 있습니다. 정답이 담긴 비교 기준 파일은 정한 시각 전까지 잠금 표시(<span class="tf-chip tf-chip--lock">15:35 공개</span>)로 보이고, 시각이 지나면 저절로 받기 단추로 바뀝니다 → [자료는 언제 열리나](course.md#release).
+- 각 일차의 받을 파일은 그날 쪽의 **파일 받기** 카드에 있습니다. 이번 차수는 정답이 담긴 비교 기준 파일까지 처음부터 모두 열려 있습니다 — 먼저 내 결과를 만든 뒤 견주세요 → [자료는 언제 열리나](course.md#release).
 
 ### 시작 파일의 주요 열 {#checkpoint-columns}
 
@@ -65,13 +65,13 @@ title: 데이터
 | `d2_news.csv` | 300 | `news_id` · `buyer_id` · `ref_window` · `date` · `lang` · `headline` · `body_short` · `source_type`(합성 · 과정 제작) — 실습 B는 앞 100행 |
 | `d2_end_features.csv` | 150 · 32열 | 내가 만드는 융합 특성표(`workbench/day2/outputs/`) — 정제한 특성 25열(결측 표시 `fin_missing` · `neg_equity` 포함) + `overdue_usd` · `cum_dpd_days` + 뉴스 지표(`news_cnt_30d` · `news_sent_0_10_30d` · `news_sent_min_30d` · `news_risk_30d` · `no_news_flag`), `buyer_id` 첫 열 · `late_30d` 끝 열 |
 | `d3_start_features.csv` · `d3_start_scoring.csv` | 300 · 150 | 2일차 특성(강사본) + `sample_weight`(불균형 보정) · `split_suggested`(바이어 단위 70/30 분할 제안 — 패널은 시간 분할) / 예측 대상은 기준일 2026-09-30, 레이블 없음 |
-| `d3_end_scored.csv` | 150 | 내가 만드는 파일은 6열 — `buyer_id` · `ref_date` · `pd_30d`(30일 이내 연체 확률) · `grade`(S/A/B/C) · `threshold_used` · `model_version`. 18:00에 열리는 강사 기준 파일(17열)은 여기에 `pred_late` · `grade_rule` · `rank_pct` · 상위 사유 열이 더 있다 |
+| `d3_end_scored.csv` | 150 | 내가 만드는 파일은 6열 — `buyer_id` · `ref_date` · `pd_30d`(30일 이내 연체 확률) · `grade`(S/A/B/C) · `threshold_used` · `model_version`. 강사 기준 파일(17열 · 비교 기준)은 여기에 `pred_late` · `grade_rule` · `rank_pct` · 상위 사유 열이 더 있다 |
 | `d4_start_scored.csv` | 150 · 35열 | 3일차 기준 등급 파일(`pd_30d` · `grade` · `grade_quantile` · 상위 사유 · `threshold_used`) + 한도 계산 열(`terms_days` · `ksure_insured` · `ksure_limit_usd` · `monthly_sales_usd` · `open_ar_usd` · `overdue_amount_usd` · `current_limit_usd` · `oecd_crc`) + 가정 열(`pd_annual_assumed` · `lgd_assumed` · `coverage_ratio`) + 전략 · 신용사건 표시(`strategic_flag` · `bankruptcy_flag`) |
 | `d4_params.csv` | 65 | 정책 숫자 표 — `excel_name`(코드가 찾는 이름) · `value`(값, 비율은 소수) · `unit` · `status`(확인 · 계산 · 가정 · 교육용 가정) · `as_of` · `note`. 총액 비율(`TotalCapShare`) · EL 예산(`Alpha`) · 국가 캡(`CtryCap_*`) · 등급별 PD · 가산금리 · 보험료 같은 값이 든다. 금리 · 환율 값은 교육용 기준일의 공개 값을 옮긴 것이고 거래용이 아니다 |
 | `d4_scenarios.csv` | 6 | 시나리오 S0 기준 · S1 경미 · S2 중간 · S3 심각 · S4 극단(`pd_multiplier` · `lgd_scenario` · `usd_krw_level` · `rate_shock_bp`)과 2026년 실제 원/달러 경로 참고 행(`row_type`이 `reference`). PD 배수 · LGD는 교육용 가정 |
 | `d4_open_inv.csv` | 300 · 14열 | 기준일 미결 인보이스 — `invoice_id` · `buyer_id` · `payment_method` · `ksure_insured` · `due_date` · `amount_usd` · `paid` · `terms_change_date` · `bank_change_request`(원장 기준 0건이 정상 — 경보 규칙의 입력) |
-| `d4_report_input.json` | – | 15:00에 열림 — 보고서 지표 JSON(포트폴리오 · 한도 · 시나리오 · 경보 · 주의 바이어 5곳 · 절감액 · 기준 · 승인 주체). 문장 속 숫자를 대조하는 기준 |
-| `d4_end_limits.xlsx` | – | 18:00에 열리는 강사 정답 요약 — 시트 `limits`(바이어별 제안 한도) · `portfolio` · `constraints` · `scenario_results` · `early_warning` · `report_input` · `report_draft` 등. `get_day_files.py 4` 또는 4일차 '파일 받기'에서 받는다 |
+| `d4_report_input.json` | – | 보고서 지표 JSON(포트폴리오 · 한도 · 시나리오 · 경보 · 주의 바이어 5곳 · 절감액 · 기준 · 승인 주체). 문장 속 숫자를 대조하는 기준 |
+| `d4_end_limits.xlsx` | – | 강사 정답 요약(수업 뒤 복습용) — 시트 `limits`(바이어별 제안 한도) · `portfolio` · `constraints` · `scenario_results` · `early_warning` · `report_input` · `report_draft` 등. `get_day_files.py 4` 또는 4일차 '파일 받기'에서 받는다 |
 | `d5_start.csv` | 300 이하 · 29열 | 2026-09-30 미결 인보이스: `invoice_id` · `buyer_id` · 금액 · 결제기일 · `dpd` · 독촉 단계 · 사고통지 기한 · `grade` · `pd_30d` · 한도 · 경보 표시(메일 주소는 가상) |
 | `d6_crisis_pack.xlsx` | – | 시트 `cards`(카드별 영향 바이어·시나리오) · `buyer_changes`(결제조건·단가·PD 배수·송금 지연 변경) 등 |
 
@@ -229,7 +229,7 @@ SEC 발췌는 영어 원문을 고치지 않았고(둥근 따옴표만 곧은 �
 
 ### 과정이 끝난 뒤 — 원천 데이터와 생성기 {#after}
 
-합성 데이터의 원천(`data/raw/`)과 과정 데이터를 만든 생성 코드는 과정이 끝나는 **12/9(수) 19:00에 자동으로 공개**됩니다. 그때 아래 카드가 받기 단추로 바뀝니다(1–3분 뒤 새로 고침).
+합성 데이터의 원천(`data/raw/`)과 과정 데이터를 만든 생성 코드는 과정이 끝난 **12/9(수) 19:00 뒤에 공개**합니다. 그때 아래 카드가 받기 단추로 바뀝니다.
 
 --8<-- "docs/_snippets/after/files_all_root_cards.md"
 

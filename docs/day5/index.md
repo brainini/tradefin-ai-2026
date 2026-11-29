@@ -46,7 +46,7 @@ title: 5일차 — AI 금융 에이전트 및 채권 관리 종합 제어 대시
 
 <div class="tf-timeline" markdown>
 
-1. <time>08:30</time> (자동) 시작 파일 `d5_start.csv`가 열립니다 — 내 저장소에서 `uv run python tools/get_day_files.py 5` · Claude Code 로그인과 모드 표시 점검
+1. <time>08:30</time> 시작 파일 `d5_start.csv` 받기(처음부터 열려 있음) — 내 저장소에서 `uv run python tools/get_day_files.py 5` · Claude Code 로그인과 모드 표시 점검
 2. <time>09:00–09:50</time> **1교시** 시작하며 · 웹과 API(URL · HTTP · 상태 코드 · 프론트엔드와 백엔드 · API · JSON · 인증 · CORS) · 현장: 외화 채권 환산 — **시연 1** 실시간 환율로 미수금 다시 보기
 3. <time>10:00–10:50</time> **2교시** 실시간 연동(폴링 · 캐시) · 웹앱 만들기와 배포(React · Next.js · TypeScript · Streamlit · 환경변수) — **시연 2** Next.js 대시보드
 4. <time>11:00–11:50</time> **3교시** 데이터베이스(표와 키 · SQL · 트랜잭션) · 현장: 독촉 운영 · RAG(청킹 · BM25 · 인용 · 기권 · F1@K) — **시연 3** 채권 DB · **시연 4** 규정 PDF 챗봇
@@ -160,7 +160,7 @@ Claude Code는 Pro 이상 구독이나 API(Console) 계정으로 로그인합니
 uv run python tools/get_day_files.py 5
 ```
 
-- 카드에 잠금 표시가 있는 파일은 그 시각 뒤에 받습니다 — `d5_start.csv`와 칸 영향표는 **12/8(화) 08:30**. 그 전에는 명령도 `[열기 전]`으로 알려 주고, 시각이 지난 뒤 같은 명령을 다시 실행하면 새로 열린 파일만 더 받습니다.
+- 이번 차수는 `d5_start.csv`와 칸 영향표까지 처음부터 열려 있습니다.
 - **원본(`data/` · `labs/` · `rag/`)은 고치지 않습니다.** 요구사항 카드 · 톤 표는 `workbench/day5/data/`의 작업 사본에서, 코드는 `scripts/`와 `app/`에, 결과는 `workbench/day5/outputs/`에 둡니다.
 - 저장소 없이 채팅 경로로 하는 분은 아래 카드에서 받습니다 — 맨 위 **`day5_files.zip`**을 받아 압축을 풀면 `D5` 폴더 하나에 지금 열린 파일이 들어 있습니다. 규정 PDF(`hanbit_credit_policy.pdf`)는 압축 파일 안 `rag/corpus/` 폴더에 있습니다 — 실습 A2에서 채팅 프로젝트에 올리는 파일입니다(카드에서 따로 받아도 됩니다).
 

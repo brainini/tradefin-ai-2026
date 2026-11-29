@@ -129,8 +129,8 @@ title: 3일차 실습 B — 등급 · 근거 · 환율
     <dt>어떻게 만들었나</dt><dd markdown>실습 A의 A2 설정 그대로(학습 212행 · LightGBM · 시드 42) 한 번 학습한 모델로 150곳 점수와 시험 88행 예측을 소수 4자리로 넣고, t = 0.17(비용 5:1의 이론값 1/6) · `IFS` 등급 수식(가장 위험한 C부터 검사) · 조건부 서식 · `COUNTIF` 분포(피벗과 같은 값) · 단조성 표를 **수식으로** 넣었습니다. 수식과 계산값을 함께 저장해 AI가 파일을 읽어도 값이 보이고, 모든 숫자는 파이썬으로 같은 규칙을 다시 계산해 맞췄습니다.</dd>
     </dl>
 
-    [완성본 엑셀 받기](../downloads/day3/d3_grade_banding_example.xlsx){ .md-button .md-button--primary download data-tf-open="2026-12-01T23:30:00Z" }
-    [같은 값 CSV 받기](../downloads/day3/d3_grade_example.csv){ .md-button download data-tf-open="2026-12-01T23:30:00Z" }
+    [완성본 엑셀 받기](../downloads/day3/d3_grade_banding_example.xlsx){ .md-button .md-button--primary download }
+    [같은 값 CSV 받기](../downloads/day3/d3_grade_example.csv){ .md-button download }
 
 !!! me "내가 할 일"
 

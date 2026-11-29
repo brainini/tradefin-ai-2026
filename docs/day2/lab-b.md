@@ -277,7 +277,7 @@ title: 2일차 실습 B · 뉴스 위험지수와 융합 특성표
     | **±2 이내 비율** | 차이가 2점 이하인 건의 비율 | 실무 허용 오차 안의 비율 |
     | **라벨 일치율** | severe · high · watch · low가 같은 비율 | 경보 단위의 정확도 — 다수 범주(low)에 속기 쉽습니다 |
 
-[정답 20건 받기(15:35 이후)](../downloads/day2/d2_news_answer.csv){ .md-button download data-tf-open="2026-12-01T06:35:00Z" } — 채팅 경로 · CLI가 막혔을 때
+[정답 20건 받기(15:35 이후)](../downloads/day2/d2_news_answer.csv){ .md-button download } — 채팅 경로 · CLI가 막혔을 때
 
 !!! prompt "프롬프트 B4 — 정답 20건과 비교"
 

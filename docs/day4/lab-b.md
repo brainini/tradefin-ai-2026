@@ -288,7 +288,7 @@ title: 4일차 실습 B — 경보 자동화와 경영진 리포트
     <dt>어떻게 만들었나</dt><dd markdown>오전 시연 1(한도안) · 2(스트레스 표) · 4(경보 요약)의 결과 파일과 원장 CSV에서 **코드가** 숫자를 모았습니다. 같은 일을 내 결과로 해 보려면 확장 B4.</dd>
     </dl>
 
-    [:material-code-json: 지표 JSON 받기](../downloads/day4/d4_report_input.json){ .md-button .md-button--primary download data-tf-open="2026-12-07T06:00:00Z" }
+    [:material-code-json: 지표 JSON 받기](../downloads/day4/d4_report_input.json){ .md-button .md-button--primary download }
 
 !!! prompt "프롬프트 B2-CC — 카드 ① 해석을 파일로 바로(Claude Code)"
 

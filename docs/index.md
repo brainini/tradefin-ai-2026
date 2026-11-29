@@ -6,7 +6,7 @@ hide:
 !!! info "4–6일차(12/7–9) 실제 수업은 수업판으로 — [4일차 수업판](day4/class.md) · [5일차 수업판](day5/class.md) · [6일차 수업판 해커톤](day6/hack.md). 아래 4–6일차 카드와 하루 시간표(실습 A · B)는 인쇄본 계획(참고)입니다."
 
 <div class="tf-hero tf-home" markdown>
-<span class="tf-eyebrow">2026-11-30(월) – 12-02(수) · 12-07(월) – 12-09(수) · 6일 · 매일 09:00–18:00 · 서울 구로 · 생각공장</span>
+<span class="tf-eyebrow">2026-11-30(월) – 12-02(수) · 12-07(월) – 12-09(수) · 6일 · 매일 09:00–18:00 · 생각공장 구로</span>
 
 # 생성형 AI 기반 무역 금융 리스크 최적화 과정
 
@@ -45,7 +45,7 @@ hide:
 
 -   :material-map-marker-outline:{ .lg .middle } **강의장**
 
-    서울 구로 · 생각공장 · <span data-tf-link="venue"></span><br><small>매일 08:40부터 설치 · 로그인 점검</small>
+    생각공장 구로 · <span data-tf-link="venue"></span><br><small>매일 08:40부터 설치 · 로그인 점검</small>
 
 </div>
 
@@ -151,7 +151,7 @@ hide:
 
 -   :material-content-copy:{ .lg .middle } **프롬프트 · 파일**
 
-    프롬프트 상자 오른쪽 위 :material-content-copy: 로 통째로 복사하고 `{중괄호}` 칸만 바꿉니다. 입력 파일은 실습 쪽 **입력 파일 받기** 카드에 있고, 비교용 기준 파일은 정한 시각에 저절로 열립니다(잠금 표시 <span class="tf-chip tf-chip--lock">15:35 공개</span>).
+    프롬프트 상자 오른쪽 위 :material-content-copy: 로 통째로 복사하고 `{중괄호}` 칸만 바꿉니다. 입력 파일은 실습 쪽 **입력 파일 받기** 카드에 있고, 비교용 기준 파일도 이번 차수는 처음부터 열려 있습니다 — 먼저 내 결과를 만든 뒤 견주세요.
 
 </div>
 
