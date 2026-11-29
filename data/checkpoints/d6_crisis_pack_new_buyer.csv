@@ -1,0 +1,22 @@
+﻿field,field_ko,value_before,value_now,note
+buyer_id,바이어 ID,NEW01,NEW01,가상 신규 바이어(UAE)
+country_code,국가,ARE,ARE,OECD CRC 2
+since_year,거래 시작,2026,2026,석 달 전 등록 — 결제 이력 없음
+contact_channel,연락 수단,personal,personal,개인 메일 · 메신저로만 연락(회사 도메인 없음)
+requested_terms,요청 결제조건,TT 10/90,TT 10/90,선수금 10% · 잔금 90% 외상(90일)
+current_limit_usd,현재 한도,100000,100000,임시 한도
+limit_request_usd,요청 한도,,500000,영업팀 긴급 증액 요청(5배)
+insurance_push,무역보험 가입·증액 권유,N,Y,바이어가 무역보험 가입과 한도 증액을 먼저 권함
+fin_missing,재무제표 미비,1,0,3개월 전 = 감사 재무제표 없음(관리 재무만)
+audit_report,감사보고서 제출,N,Y,지난주 현지 회계법인 명의 감사보고서 제출
+audit_firm_verified,감사인 실존 확인,N,N,아무도 확인하지 않음 — 확인 필요
+current_ratio,유동비율,0.8,2.1,관리 재무 → 감사보고서
+op_margin,영업이익률,-0.03,0.12,−3% → 12%
+debt_to_equity,부채비율(D/E),,0.6,3개월 전 미제출
+dso,DSO(일),,40,3개월 전 미제출
+screening_score,신규 바이어 심사표 점수,0,100,아래 screening_rule — 감사인 검증 여부는 점수에 없다
+grade_screening,심사 등급,C,A,신규 바이어는 S 불가 [교육용 가정]
+third_country_ship,제3국 선적 요구,확인 필요,확인 필요,카드에 없음 — 선적 서류로 확인
+industry_item_match,업종-품목 일치,확인 필요,확인 필요,바이어 업종과 주문 품목 대조
+fraud_type,사기 유형(카드),broker,broker,2026-09-22 첫 보도 사례와 같은 구조(선수 10% · 외상 90%)
+screening_rule,심사표 기준,,,유동비율 ≥2.0 30점(1.5–2.0 20 · 1.0–1.5 10) · 영업이익률 ≥10% 30점(5–10% 20 · 0–5% 10) · 부채비율 ≤1.0 20점(1–2 10) · 감사보고서 제출 20점 · 미제출 항목 0점 → 80점↑ A · 60–79 B · 60 미만 C [교육용 가정]

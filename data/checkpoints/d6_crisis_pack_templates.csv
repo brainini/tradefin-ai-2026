@@ -1,0 +1,15 @@
+﻿template_id,file,purpose,who,deadline
+T01,labs/day6/sop_template.md,SOP 0–10장 + 부록(= 팀 저장소 sop/SOP_template.md),⑤ · ④,CP3 14:50(0–6장) · 15:50(0–10장)
+T02,labs/day6/roi_kpi_template.xlsx,팀 ROI 3안(보수 · 기준 · 낙관) · 도구비 S0–S3 · 나만의 KPI · 1주 타임로그,③ · 개인,CP3 14:50 · 17:50
+T03,labs/day6/ax_proposal_template.md,개인 AI 도입 기획서 11장(7–11장 초안과 .docx는 프롬프트 S8이 한 번에 만든다 · 비공개 폼 제출),개인,17:50 비공개 폼
+T04,labs/day6/presentation_template.md,7분 데모 6구간 대본 + 예상 질문,⑤,CP4 15:40
+T05,labs/day6/hackathon_brief.md,해커톤 안내 · Step 1–8 카드 · 체크포인트,전원,–
+T06,labs/day6/hackathon_rules.md,규칙 한 장,전원,–
+T07,labs/day6/role_cards.md,역할 카드 5종(넘기는 것 · 완료 체크),전원,09:25 역할 이슈
+T08,labs/day6/standup_board.md,CP2 스탠드업 3분 양식,저장소 관리자,11:45
+T09,labs/day6/kit_checklist.md,README 5항목 · 보안 점검 3검색 · v1.0 릴리스 절차,저장소 관리자,15:40
+T10,labs/day6/judging_rubric.xlsx,심사 기준 6개 × 1–4점 앵커 · 산식 · 시상,전원,09:09 공개
+T11,labs/day6/peer_feedback_form.md,동료 피드백 · 동료 투표(Google Form 원고),전원,17:05
+T12,labs/day6/post_assessment.md,사후 진단(사전 설문과 같은 7영역 L1–L4 + 4문항),전원,17:05
+T13,labs/day6/prompts.md,프롬프트 P6-1 SOP 생성 · P6-2 검증 · P6-3 릴리스 노트 · P6-4 데모 대본 · P6-5 규칙서 · P6-6 나만의 KPI · P6-7 팀 기획서 요약,전원,–
+T14,kit_template/ → 팀 저장소 tradefin-kit-T{조},README · data · app · sop · roi · docs 폴더와 이슈 · PR 양식,저장소 관리자,Day5 8교시

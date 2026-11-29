@@ -72,35 +72,40 @@
    "at": "2026-12-09T00:28:00Z",
    "kind": "surprise",
    "day": 6,
-   "note": "위기 카드 ①–⑤ · 변형 카드 V1 · 위기 데이터 팩(+ 시트별 CSV 10) · 팀 데이터 팩 5"
+   "note": "위기 카드 ①–⑤ · 변형 카드 V1 · 위기 데이터 팩(+ 시트별 CSV 10) · 팀 데이터 팩 5",
+   "released": "2026-11-29T07:26:50Z"
   },
   {
    "id": "r2",
    "at": "2026-12-09T02:15:00Z",
    "kind": "surprise",
    "day": 6,
-   "note": "카드 ⑤ 2단계(메일 카드 + 데이터)"
+   "note": "카드 ⑤ 2단계(메일 카드 + 데이터)",
+   "released": "2026-11-29T07:26:50Z"
   },
   {
    "id": "r3",
    "at": "2026-12-09T02:30:00Z",
    "kind": "surprise",
    "day": 6,
-   "note": "인젝트 1"
+   "note": "인젝트 1",
+   "released": "2026-11-29T07:26:50Z"
   },
   {
    "id": "r4",
    "at": "2026-12-09T04:15:00Z",
    "kind": "surprise",
    "day": 6,
-   "note": "인젝트 2"
+   "note": "인젝트 2",
+   "released": "2026-11-29T07:26:51Z"
   },
   {
    "id": "r5",
    "at": "2026-12-09T09:00:00Z",
    "kind": "surprise",
    "day": 6,
-   "note": "6일차 슬라이드 PDF 완성판(사전판을 덮어쓴다)"
+   "note": "6일차 슬라이드 PDF 완성판(사전판을 덮어쓴다)",
+   "released": "2026-11-29T07:26:51Z"
   },
   {
    "id": "r6",
@@ -451,8 +456,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day1_slides.pdf",
-   "size": 10415546,
-   "sha256": "778667f131f40c498f3b271013170a227a9f63ac93f3dcc201ad8b749ed30b82"
+   "size": 10414088,
+   "sha256": "37a265b0025f108db5cb9c9e0a2148041ad021da5f87b959997d8449598d47bd"
   },
   {
    "day": 2,
@@ -469,7 +474,7 @@
    "site": true,
    "zip": true,
    "order": 100,
-   "open_at": "2026-11-30T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d2_start.xlsx",
    "size": 159530,
    "sha256": "724ad02fe09fc310fe68eb2932e030d2ada58d80d11e0ccf7625903f0a691b6e"
@@ -489,7 +494,7 @@
    "site": true,
    "zip": true,
    "order": 200,
-   "open_at": "2026-11-30T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day2/d2_excel_check.xlsx",
    "size": 61080,
    "sha256": "82c7cef24b7a9ac3253f400dc30c8c0b29848293c209f413863d9a3f6f9af83a"
@@ -670,7 +675,7 @@
    "site": true,
    "zip": true,
    "order": 1200,
-   "open_at": "2026-12-01T06:35:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d2_news_answer.csv",
    "size": 2604,
    "sha256": "673b2d670bfd9301f7f35cc166521e5c496ea46a90ba6920881344a73fae5adc",
@@ -798,8 +803,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day2_slides.pdf",
-   "size": 11447316,
-   "sha256": "a60592ff9adbc8893f5ad9643a295400397bf30a5c88b8990406e2da4db2e102"
+   "size": 11446012,
+   "sha256": "cb6181d0bcea117c6eb02ec4471cc25f030ebb5e65150ec1e7354c698b15cd59"
   },
   {
    "day": 3,
@@ -815,7 +820,7 @@
    "site": true,
    "zip": true,
    "order": 100,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d3_start_features.csv",
    "size": 76320,
    "sha256": "0e38135d91034824f72fe3d27099b15132ed44f08f85d85e9b9001f00e827ebf"
@@ -834,7 +839,7 @@
    "site": true,
    "zip": true,
    "order": 200,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d3_start_scoring.csv",
    "size": 36544,
    "sha256": "b50ea79158096a182588b0870d9b0534143a6ce60291a71600d7bb9c70fc14b1"
@@ -853,7 +858,7 @@
    "site": true,
    "zip": true,
    "order": 300,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d3_features_panel.csv",
    "size": 1008341,
    "sha256": "1d43391bf3e7184e578a8a3a77c640a107208f57995ba9bfa471c70e7912af4e"
@@ -872,7 +877,7 @@
    "site": true,
    "zip": true,
    "order": 400,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day3/d3_grade_banding_example.xlsx",
    "size": 39853,
    "sha256": "d4264570d5eb2485d3c0b94d6d16f992f8cb30374a98a7b7f716646be3e70abf"
@@ -891,7 +896,7 @@
    "site": true,
    "zip": true,
    "order": 500,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day3/d3_grade_example.csv",
    "size": 3784,
    "sha256": "5c2ae7568589996c5e31b3b1349445da3b55ee6c8ebec28dc6aef6244c6a6b4d"
@@ -964,7 +969,7 @@
    "site": true,
    "zip": true,
    "order": 900,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day3/shap_sample_3buyers.csv",
    "size": 1083,
    "sha256": "948463444dca2a2bf74335affeabde309ca9cf9f1bc195e4cb7d8f839b27d4a8"
@@ -1003,8 +1008,8 @@
    "zip": false,
    "order": 1100,
    "path": "handouts/day3_slides.pdf",
-   "size": 10887981,
-   "sha256": "3333c45ab20c9bc95937dc404c6ad7a8536bdefa5c3f574d49a650b585942715"
+   "size": 10886616,
+   "sha256": "88046113b448b2ec6fc86d8313fb9be031c3a267de7c1380f35542709dd543cb"
   },
   {
    "day": 3,
@@ -1020,7 +1025,7 @@
    "site": true,
    "zip": true,
    "order": 1200,
-   "open_at": "2026-12-02T09:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d3_end_scored.csv",
    "size": 35084,
    "sha256": "ef235663e3fe6baa0b11c029fd50ff19b299e535b31d86a7897aa4fca7df5ca9"
@@ -1240,7 +1245,7 @@
    "site": true,
    "zip": true,
    "order": 1700,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day3/lab-d/buyer_board.csv",
    "size": 26594,
    "sha256": "1c82e98eb02cb4f5a0c662b6dda9abc907512bad31b129b3f99c609832643200",
@@ -1318,7 +1323,7 @@
    "site": true,
    "zip": true,
    "order": 100,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d4_start_scored.csv",
    "size": 50811,
    "sha256": "8ced73b522126c70dfe783346e390305bde079fe26082a34406ec6bf7204a01b"
@@ -1501,7 +1506,7 @@
    "site": true,
    "zip": true,
    "order": 1100,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d4_limit_model.xlsx",
    "size": 359581,
    "sha256": "a4156fbf8ad141a6908b80e03b834aafbb61c3a7d38fb1a0818bb73f4f7802fa"
@@ -1797,7 +1802,7 @@
    "site": true,
    "zip": true,
    "order": 2700,
-   "open_at": "2026-12-07T06:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/tests/test_ews_props.py",
    "size": 14717,
    "sha256": "4c170ab5482925d7cff341bd7ab0860c49651fe0f0ba12214c33dcf02d0d5e33"
@@ -1816,7 +1821,7 @@
    "site": true,
    "zip": true,
    "order": 2800,
-   "open_at": "2026-12-07T06:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d4_report_input.json",
    "size": 4790,
    "sha256": "0e3a370bd87774f17b4aa3701414082e4a192771fd39358b2cc2343029e910dc"
@@ -1835,7 +1840,7 @@
    "site": true,
    "zip": true,
    "order": 2900,
-   "open_at": "2026-12-07T06:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/make_report.py",
    "size": 14256,
    "sha256": "f5956fb7c8e633dd87bce4d95fe318eb54999eb0b7ed6ed386c424fd0f43c736"
@@ -1854,7 +1859,7 @@
    "site": true,
    "zip": true,
    "order": 3000,
-   "open_at": "2026-12-07T06:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/check_numbers.py",
    "size": 14820,
    "sha256": "84fc98b30e9f77ebf8675b6ce9ae1c5b70b907dbbff149671892ee56bdc4b12a"
@@ -1873,7 +1878,7 @@
    "site": true,
    "zip": true,
    "order": 3100,
-   "open_at": "2026-12-07T06:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/ews_example.py",
    "size": 13741,
    "sha256": "7144f1e2333f8bcab4037027d67dda8103b5b3aeb4a1e2f3991426c62980214a"
@@ -1894,8 +1899,8 @@
    "zip": false,
    "order": 3200,
    "path": "handouts/day4_slides.pdf",
-   "size": 10259285,
-   "sha256": "b0a43da41cf361a448a77733f0f556c91ac8858cc5467f08b1bb4fe05e883fa8"
+   "size": 10257975,
+   "sha256": "fe277ff830d66d1c4f824eeb41e8049090d6609b76349b923b39d764acc533fa"
   },
   {
    "day": 4,
@@ -1911,7 +1916,7 @@
    "site": true,
    "zip": true,
    "order": 3300,
-   "open_at": "2026-12-07T05:45:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/tests/test_limits_expected.py",
    "size": 2971,
    "sha256": "898cf3a828a432b1919bcd523a81200b2691b4bccc070ee2c3d4f5db3fe66576"
@@ -1930,7 +1935,7 @@
    "site": true,
    "zip": true,
    "order": 3400,
-   "open_at": "2026-12-07T05:45:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/tests/test_stress_expected.py",
    "size": 3067,
    "sha256": "87b2b0179949a0c950556541534a2423bae01587edf0c78629d9234c7559e54b"
@@ -1949,7 +1954,7 @@
    "site": true,
    "zip": true,
    "order": 3500,
-   "open_at": "2026-12-07T05:15:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/d4_cards_check.xlsx",
    "size": 13755,
    "sha256": "dbe21353ed3016906113d3a6f86c8662b09987b47c5129180a5beef5afe1e245"
@@ -1969,7 +1974,7 @@
    "site": true,
    "zip": true,
    "order": 3600,
-   "open_at": "2026-12-07T09:00:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d4_end_limits.xlsx",
    "size": 42184,
    "sha256": "fbe4d3eeed13645b256852938bc3ce12becf77fc84d1b29ffd4d7628166aca59",
@@ -2046,7 +2051,7 @@
    "site": true,
    "zip": true,
    "order": 4000,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day4/lab-c/buyer_profile.csv",
    "size": 589,
    "sha256": "053aa57b685dc9caf089e2a7d35577057782cce28cab75b7b0342a0f8cd7a915",
@@ -2085,8 +2090,8 @@
    "zip": false,
    "order": 4200,
    "path": "handouts/day4_slides_v5.pdf",
-   "size": 7482542,
-   "sha256": "9de64bb864e46af0908a55a9ccacfa7a242bb3c457d614b4f77d585a033c3ced",
+   "size": 7481234,
+   "sha256": "5d9d86356073868ad1946511b0cf2f0133f964dd75684fb05517e8036385ad2d",
    "src_note": "promoted"
   },
   {
@@ -2103,7 +2108,7 @@
    "site": true,
    "zip": true,
    "order": 100,
-   "open_at": "2026-12-07T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d5_start.csv",
    "size": 56138,
    "sha256": "cffabcadf7d78e374358bfd011a1bb5ecac63e53729f76f5c56f7922f0284466"
@@ -2356,7 +2361,7 @@
    "site": true,
    "zip": true,
    "order": 1500,
-   "open_at": "2026-12-07T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "labs/day5/b4_tone_impact.md",
    "size": 8144,
    "sha256": "eddba7a7d08c662efdbc8c4cad71e153839fb74130ccd0c5ada4be082617cad3"
@@ -2373,7 +2378,7 @@
    "site": false,
    "zip": true,
    "order": 1600,
-   "open_at": "2026-12-01T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d3_start_features.csv",
    "size": 76320,
    "sha256": "0e38135d91034824f72fe3d27099b15132ed44f08f85d85e9b9001f00e827ebf"
@@ -2430,8 +2435,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day5_slides.pdf",
-   "size": 11269868,
-   "sha256": "e5e2dfefbdb5beb0293665429120582e70afc625a61fa4ad6d74ff86d291c983"
+   "size": 11268617,
+   "sha256": "3aee14cc4495a5f3211c53e77a8049a099687a12e3e2f2fc0bb3f14681bcbc52"
   },
   {
    "day": 5,
@@ -2445,7 +2450,7 @@
    "site": false,
    "zip": true,
    "order": 2000,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "models/day3_lgbm.pkl",
    "size": 272932,
    "sha256": "11d60cc8d8271310582691b517f61b31b7c5f0e5e601d2bdc8ae72f2de1e2972"
@@ -2462,7 +2467,7 @@
    "site": false,
    "zip": true,
    "order": 2001,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "models/day3_lgbm.txt",
    "size": 270857,
    "sha256": "b4a4c224c15de171de200a116695bdb578347261b545003bf002d2eeb2a25871"
@@ -2479,7 +2484,7 @@
    "site": false,
    "zip": true,
    "order": 2002,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "models/feature_list.json",
    "size": 5020,
    "sha256": "71f95fdfc0be4bced1dcaa5ae1d8038e83b9879f3889ee4ad4e620a51a066d94"
@@ -2496,7 +2501,7 @@
    "site": false,
    "zip": true,
    "order": 2003,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "models/grade_cutoffs.json",
    "size": 709,
    "sha256": "4e7d11cc510890da107648b6956e705d50edba9b3ebb023336ac6217345735a5"
@@ -2513,7 +2518,7 @@
    "site": false,
    "zip": true,
    "order": 2004,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "models/metrics.json",
    "size": 6439,
    "sha256": "87ca002c52c81c9433096411dfd9c4ac06abb7fd88c34305f2265a160ad17717"
@@ -2530,7 +2535,7 @@
    "site": false,
    "zip": true,
    "order": 2005,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "models/model_card.md",
    "size": 2427,
    "sha256": "07267134780b6d52ca9ce318183a11da350c2787995602ff1bed651648adae7f"
@@ -2548,8 +2553,8 @@
    "zip": false,
    "order": 2100,
    "path": "handouts/day5_slides_v5.pdf",
-   "size": 7662001,
-   "sha256": "dd1ffa6b8df20a9b1c623f257cd5ab4014ee7bb4b29d67a05f647b355a03662a",
+   "size": 7660754,
+   "sha256": "feb1e72aabb5e7c76f8e00eeb68026ed153cd8720ffe7633bb090b5f2a6ea706",
    "src_note": "promoted"
   },
   {
@@ -2742,6 +2747,7 @@
    "sha256": "6d230cb401b361c793be0e544af786b574009af02ff003123b61476b9910b1f0"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2751,17 +2757,17 @@
     "lab-a"
    ],
    "label": "위기 데이터 팩",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "카드별 트리거 데이터(시트 cards · injects · buyer_changes · invoice_changes · scenarios · new_buyer · limit_realloc · budget · templates). 역할 ①(데이터)이 받아 바이어 데이터에 반영한다",
    "dest": "d6_crisis_pack.xlsx",
    "site": true,
    "zip": true,
    "order": 1100,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 35260,
+   "sha256": "50736492f81646bb723ea5f666e4214dd0b006e5649e128d8e6d38bb0f8691a6"
   },
   {
+   "path": "data/checkpoints/d6_teams/team_01.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2771,17 +2777,17 @@
     "lab-a"
    ],
    "label": "팀 1 데이터 팩",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "1조 데이터 팩 — 1조가 받는 위기 카드의 변경분 · 대상 바이어 지금 값 · 미결 인보이스 · 기한 행 · 질문 5개. 우리 조 번호의 파일만 쓴다(README 시트의 카드 이름이 종이 카드와 같은지 확인)",
    "dest": "teams/team_01.xlsx",
    "site": true,
    "zip": true,
    "order": 1200,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 20617,
+   "sha256": "311f2f1cd7293a89c1c22578370e692066c83a7b14232bb56ecd7577f4ec3f92"
   },
   {
+   "path": "data/checkpoints/d6_teams/team_02.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2791,17 +2797,17 @@
     "lab-a"
    ],
    "label": "팀 2 데이터 팩",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "2조 데이터 팩 — 2조가 받는 위기 카드의 변경분 · 대상 바이어 지금 값 · 미결 인보이스 · 기한 행 · 질문 5개. 우리 조 번호의 파일만 쓴다(README 시트의 카드 이름이 종이 카드와 같은지 확인)",
    "dest": "teams/team_02.xlsx",
    "site": true,
    "zip": true,
    "order": 1300,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 20559,
+   "sha256": "53b15930f0e2e56bbb473636ab87c8f0a5dc88be2d95400e6e0c5778ae6a9a08"
   },
   {
+   "path": "data/checkpoints/d6_teams/team_03.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2811,17 +2817,17 @@
     "lab-a"
    ],
    "label": "팀 3 데이터 팩",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "3조 데이터 팩 — 3조가 받는 위기 카드의 변경분 · 대상 바이어 지금 값 · 미결 인보이스 · 기한 행 · 질문 5개. 우리 조 번호의 파일만 쓴다(README 시트의 카드 이름이 종이 카드와 같은지 확인)",
    "dest": "teams/team_03.xlsx",
    "site": true,
    "zip": true,
    "order": 1400,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 25668,
+   "sha256": "83dd7bbcbd17845d61cea2a8a0b9dc4481b874092c80d518a342e7118c4ceafd"
   },
   {
+   "path": "data/checkpoints/d6_teams/team_04.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2831,17 +2837,17 @@
     "lab-a"
    ],
    "label": "팀 4 데이터 팩",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "4조 데이터 팩 — 4조가 받는 위기 카드의 변경분 · 대상 바이어 지금 값 · 미결 인보이스 · 기한 행 · 질문 5개. 우리 조 번호의 파일만 쓴다(README 시트의 카드 이름이 종이 카드와 같은지 확인)",
    "dest": "teams/team_04.xlsx",
    "site": true,
    "zip": true,
    "order": 1500,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 23862,
+   "sha256": "6101326920c9dd156c85413a1e0da8fd95892921e38ddce9bfef05674bb35cc2"
   },
   {
+   "path": "data/checkpoints/d6_teams/team_05.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2851,17 +2857,17 @@
     "lab-a"
    ],
    "label": "팀 5 데이터 팩",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "5조 데이터 팩 — 5조가 받는 위기 카드의 변경분 · 대상 바이어 지금 값 · 미결 인보이스 · 기한 행 · 질문 5개. 우리 조 번호의 파일만 쓴다(README 시트의 카드 이름이 종이 카드와 같은지 확인)",
    "dest": "teams/team_05.xlsx",
    "site": true,
    "zip": true,
    "order": 1600,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 18866,
+   "sha256": "88ca7455993a3702f99e3516fc2b0173dc571f9b8e398abd0a370a68cab541a4"
   },
   {
+   "path": "data/checkpoints/d6_card5_stage2.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2871,17 +2877,17 @@
     "lab-a"
    ],
    "label": "카드 ⑤ 2단계 데이터",
-   "desc": "12/9(수) 11:15 자동 공개",
+   "desc": "11:15 카드 ⑤ 팀에 2단계 카드와 함께 공개한다(다른 팀은 쓰지 않는다)",
    "dest": "d6_card5_stage2.xlsx",
    "site": true,
    "zip": true,
    "order": 1700,
-   "path": null,
-   "placeholder": true,
    "bundle": "r2",
-   "open_at": "2026-12-09T02:15:00Z"
+   "size": 8542,
+   "sha256": "f28731b23e91b6440d142be3999a6c7f4d245658ab28c81f2919a1cebfb03ae3"
   },
   {
+   "path": "labs/day6/crisis_cards/card5_stage2_mail.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2891,17 +2897,17 @@
     "lab-a"
    ],
    "label": "위기 카드 ⑤ 2단계 카드",
-   "desc": "12/9(수) 11:15 자동 공개",
+   "desc": "11:15 카드 ⑤ 팀에 종이 카드와 같은 내용으로 공개한다(다른 팀은 쓰지 않는다)",
    "dest": "cards/card5_stage2.md",
    "site": true,
    "zip": true,
    "order": 1800,
-   "path": null,
-   "placeholder": true,
    "bundle": "r2",
-   "open_at": "2026-12-09T02:15:00Z"
+   "size": 1933,
+   "sha256": "a4d217358f5df4dcf34970ae349fe2ca4f4ad9bd1340008eed82ccbe0f143fd5"
   },
   {
+   "path": "labs/day6/crisis_cards/card1_hormuz_oil.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2911,17 +2917,17 @@
     "lab-a"
    ],
    "label": "위기 카드 ①",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "주카드 원문(종이 카드와 같다). 09:31 봉투를 연 뒤 우리 조 카드만 cards/로 옮긴다",
    "dest": "cards/card1.md",
    "site": true,
    "zip": true,
    "order": 1900,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 4018,
+   "sha256": "b4a7c738e1b00433470fc7080d9d5a767ea405e8afbdd884e5954c2b8a0b2146"
   },
   {
+   "path": "labs/day6/crisis_cards/card2_fx_crash_transfer.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2931,17 +2937,17 @@
     "lab-a"
    ],
    "label": "위기 카드 ②",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "주카드 원문(종이 카드와 같다). 09:31 봉투를 연 뒤 우리 조 카드만 cards/로 옮긴다",
    "dest": "cards/card2.md",
    "site": true,
    "zip": true,
    "order": 2000,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 4311,
+   "sha256": "6aedcb1e90e21c82d0122d4ddbe848c9458e4bb16cda0edb454a73b8dcd8b580"
   },
   {
+   "path": "labs/day6/crisis_cards/card3_eu_cbam.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2951,17 +2957,17 @@
     "lab-a"
    ],
    "label": "위기 카드 ③",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "주카드 원문(종이 카드와 같다). 09:31 봉투를 연 뒤 우리 조 카드만 cards/로 옮긴다",
    "dest": "cards/card3.md",
    "site": true,
    "zip": true,
    "order": 2100,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 4046,
+   "sha256": "3efc30bb182ae1f352bc78309f81281e100ae5e3c689cbadd26341b379f604dd"
   },
   {
+   "path": "labs/day6/crisis_cards/card4_us_tariff.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2971,17 +2977,17 @@
     "lab-a"
    ],
    "label": "위기 카드 ④",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "주카드 원문(종이 카드와 같다). 09:31 봉투를 연 뒤 우리 조 카드만 cards/로 옮긴다",
    "dest": "cards/card4.md",
    "site": true,
    "zip": true,
    "order": 2200,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 3843,
+   "sha256": "ed408fc5a698479eac0ac975e13756f98dbe05359e9637c74085fb3facb6ce9d"
   },
   {
+   "path": "labs/day6/crisis_cards/card5_broker_fraud.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -2991,17 +2997,17 @@
     "lab-a"
    ],
    "label": "위기 카드 ⑤",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "주카드 원문(종이 카드와 같다). 09:31 봉투를 연 뒤 우리 조 카드만 cards/로 옮긴다",
    "dest": "cards/card5.md",
    "site": true,
    "zip": true,
    "order": 2300,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 5162,
+   "sha256": "240a09b25f448b3e6315964c9ba0e5ebfd704fd8545023da9ad74dce2654427d"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_cards.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3010,17 +3016,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — cards 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "cards 시트와 같은 내용(UTF-8 BOM) — 카드 5종 + 변형 V1 요약(대상 바이어 · 시나리오 · 바뀌는 값 · 기대 산출 · 최소 완료 기준). 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_cards.csv",
    "site": true,
    "zip": true,
    "order": 2400,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 3830,
+   "sha256": "6653acd310121f0cf84c842ed20895b18702ac561909ba436ce5586cfee67c64"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_injects.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3029,17 +3035,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — injects 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "injects 시트와 같은 내용(UTF-8 BOM) — 공통 인젝트 2장의 시각과 쓰는 파일(내용은 투입 시각에 카드로 공개). 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_injects.csv",
    "site": true,
    "zip": true,
    "order": 2500,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 612,
+   "sha256": "c3dade406f9599077067e7277e021f0ff9c13ac8189204dd4187be341d8423ee"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_buyer_changes.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3048,17 +3054,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — buyer_changes 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "buyer_changes 시트와 같은 내용(UTF-8 BOM) — 바이어 단위 변경 — 카드 × 바이어 1행(빈칸 = 그대로). 역할 ①(데이터)이 한 줄씩 반영한다. 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_buyer_changes.csv",
    "site": true,
    "zip": true,
    "order": 2600,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 9908,
+   "sha256": "49efd946499412ccad179d10685b1dd17f15227a9f48f7973f83ee759c7d8ece"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_invoice_changes.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3067,17 +3073,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — invoice_changes 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "invoice_changes 시트와 같은 내용(UTF-8 BOM) — 인보이스 단위 변경(해당 카드의 인보이스 결제기일 재설정). 역할 ①이 미결 인보이스 파일에 반영한다. 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_invoice_changes.csv",
    "site": true,
    "zip": true,
    "order": 2700,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 685,
+   "sha256": "feaa1475c3e252b1b2cdf42b43467b159c427569553e32c84d3fb42c73183381"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_scenarios.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3086,17 +3092,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — scenarios 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "scenarios 시트와 같은 내용(UTF-8 BOM) — 카드별 시나리오 값(PD 배수 · LGD · 원/달러 · 금리) — 역할 ③이 기대손실(EL) 표의 카드 시나리오 열에 쓴다. 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_scenarios.csv",
    "site": true,
    "zip": true,
    "order": 2800,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 3515,
+   "sha256": "1be50d94b2e893e96ae4acb66b044c9c403e80005daee23ff9506d1ec3e5d02c"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_new_buyer.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3105,17 +3111,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — new_buyer 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "new_buyer 시트와 같은 내용(UTF-8 BOM) — 해당 카드의 신규 바이어 속성(3개월 전 · 지금). 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_new_buyer.csv",
    "site": true,
    "zip": true,
    "order": 2900,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 2060,
+   "sha256": "9faf2c76720bab21872a39618184c6af343ea875c3f038b39813f6691cf04003"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_new_buyer_features.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3124,17 +3130,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — new_buyer_features 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "new_buyer_features 시트와 같은 내용(UTF-8 BOM) — 신규 바이어 특성 2행(d3_start_scoring.csv와 같은 열) — 카드 ⑤의 점수화 입력. 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_new_buyer_features.csv",
    "site": true,
    "zip": true,
    "order": 3000,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 1069,
+   "sha256": "22d6b5c972d66880d00d4ef2f70c3be9a9a126c4fa3552822c7aae12a0ca19d1"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_limit_realloc.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3143,17 +3149,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — limit_realloc 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "limit_realloc 시트와 같은 내용(UTF-8 BOM) — 한도 재배정 표 — 현행 한도 · 4일차 한도 + 팀이 채울 빈칸. 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_limit_realloc.csv",
    "site": true,
    "zip": true,
    "order": 3100,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 7298,
+   "sha256": "e889fe52f1c22ea604217665aa9f4400f1bbb200f487fe153dd67a9ddc35c3dd"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_budget.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3162,17 +3168,17 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — budget 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "budget 시트와 같은 내용(UTF-8 BOM) — 연간 채권관리 · 대외자문 예산 표(가상) — ROI 템플릿 입력. 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_budget.csv",
    "site": true,
    "zip": true,
    "order": 3200,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 3466,
+   "sha256": "3e0710ff349f0f04de472e213b6af0b94ebce5c5578ed630549a1ebdb6f8466f"
   },
   {
+   "path": "data/checkpoints/d6_crisis_pack_templates.csv",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3181,36 +3187,36 @@
     "cards"
    ],
    "label": "위기 데이터 팩 — templates 시트(CSV)",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "templates 시트와 같은 내용(UTF-8 BOM) — 양식 파일 위치 목록(labs/day6/). 스크립트(Claude Code)나 채팅 AI에 올리기 편한 형식",
    "dest": "csv/d6_crisis_pack_templates.csv",
    "site": true,
    "zip": true,
    "order": 3300,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 1798,
+   "sha256": "07ec025620eabd596ec6959818c9783dcae2b391f0a12a001b483f1c18b018ce"
   },
   {
+   "path": "handouts/day6_slides.pdf",
    "day": 6,
-   "where": "files",
+   "where": "sealed",
    "role": "handout",
    "badge": "참고",
    "practices": [
     "hack"
    ],
    "label": "강의 슬라이드(PDF)",
-   "desc": "그날 강의 슬라이드의 수강생판 — 발표자 노트 제외, 외부 기관 화면 캡처는 자리 표시. 14 · 24 · 25쪽은 수업 중에 공개되는 내용이라 비워 두었다가 12/9(수) 18:00에 완성판으로 바뀐다",
+   "desc": "그날 강의 슬라이드의 수강생판(완성판) — 발표자 노트 제외, 외부 기관 화면 캡처는 자리 표시(강의장에서만 보여 준다)",
    "dest": "day6_slides.pdf",
    "site": true,
    "zip": false,
-   "order": 3400,
-   "path": "handouts/day6_slides.pdf",
-   "size": 5732203,
-   "sha256": "a2a352d01383131ff55372de3b03890073adb8dd9c2fb2988d2ac1658bd8da55",
-   "src_note": "promoted"
+   "order": 3500,
+   "bundle": "r5",
+   "size": 5958038,
+   "sha256": "afbb2d3264a780019153b3209620a9cac54550dcd04c2df23fd59f2eed79bd33"
   },
   {
+   "path": "labs/day6/variants/pub_bond_call.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3220,17 +3226,17 @@
     "lab-a"
    ],
    "label": "변형 카드 V1",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "변형 카드 원문(종이 카드와 같다) — 해당 팀만 쓴다",
    "dest": "cards/variant_v1.md",
    "site": true,
    "zip": true,
    "order": 3600,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 1559,
+   "sha256": "a694e6f89e05258e1dc6312d6068e0e17a7bd5cbf03fc40b53aac3f7aeb79632"
   },
   {
+   "path": "labs/day6/injects/i1_krw_drop.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3240,17 +3246,17 @@
     "lab-a"
    ],
    "label": "인젝트 1",
-   "desc": "12/9(수) 11:30 자동 공개",
+   "desc": "공통 인젝트 1 원문(종이 카드와 같다)",
    "dest": "injects/inject1.md",
    "site": true,
    "zip": true,
    "order": 3700,
-   "path": null,
-   "placeholder": true,
    "bundle": "r3",
-   "open_at": "2026-12-09T02:30:00Z"
+   "size": 2153,
+   "sha256": "f9dd831ef0c84d49f034b2d7c9f512f3ccf62204eff89eb510027253b1e6c9d7"
   },
   {
+   "path": "labs/day6/injects/i2_ksure_notice_deadline.md",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3260,15 +3266,14 @@
     "lab-a"
    ],
    "label": "인젝트 2",
-   "desc": "12/9(수) 13:15 자동 공개",
+   "desc": "공통 인젝트 2 원문(종이 카드와 같다)",
    "dest": "injects/inject2.md",
    "site": true,
    "zip": true,
    "order": 3800,
-   "path": null,
-   "placeholder": true,
    "bundle": "r4",
-   "open_at": "2026-12-09T04:15:00Z"
+   "size": 1919,
+   "sha256": "642347ccaa01505b0c0b58208a85a37f3aac68024ac4bdccf80cbe5eca4a0927"
   },
   {
    "day": 6,
@@ -3340,7 +3345,7 @@
    "site": true,
    "zip": true,
    "order": 4200,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d4_start_scored.csv",
    "size": 50811,
    "sha256": "8ced73b522126c70dfe783346e390305bde079fe26082a34406ec6bf7204a01b"
@@ -3413,7 +3418,7 @@
    "site": true,
    "zip": true,
    "order": 4600,
-   "open_at": "2026-12-06T23:30:00Z",
+   "open_at": "2026-11-28T15:00:00Z",
    "path": "data/checkpoints/d4_limit_model.xlsx",
    "size": 359581,
    "sha256": "a4156fbf8ad141a6908b80e03b834aafbb61c3a7d38fb1a0818bb73f4f7802fa"
@@ -3455,6 +3460,7 @@
    "sha256": "d0960323829ffc999b81e1e7bad3932a36dfd1f80bb0f1face588c38ae34ede7"
   },
   {
+   "path": "labs/day6/roi_cards/roi_kpi_card1.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3463,17 +3469,17 @@
     "lab-b"
    ],
    "label": "ROI 완성본 — 카드 ①",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "카드 ① 팀의 ROI 3안 — 운영비 · 편익 1항목을 미리 채웠고, 왜 그렇게 넣었는지는 22_근거, 한 칸씩 흔든 결과는 61_한칸민감도 시트",
    "dest": "roi/roi_kpi_card1.xlsx",
    "site": true,
    "zip": true,
    "order": 4900,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 35731,
+   "sha256": "869bee6a17f746d4aba3f04839eb565f1199662713c44193d6bc9908bfbbc373"
   },
   {
+   "path": "labs/day6/roi_cards/roi_kpi_card2.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3482,17 +3488,17 @@
     "lab-b"
    ],
    "label": "ROI 완성본 — 카드 ②",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "카드 ② 팀의 ROI 3안 — 운영비 · 편익 1항목을 미리 채웠고, 왜 그렇게 넣었는지는 22_근거, 한 칸씩 흔든 결과는 61_한칸민감도 시트",
    "dest": "roi/roi_kpi_card2.xlsx",
    "site": true,
    "zip": true,
    "order": 5000,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 35689,
+   "sha256": "736c46701eb7db2d54fba2ccffc771cc0df2ed4acfa30a30dc6ea3274c25ff48"
   },
   {
+   "path": "labs/day6/roi_cards/roi_kpi_card3.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3501,17 +3507,17 @@
     "lab-b"
    ],
    "label": "ROI 완성본 — 카드 ③",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "카드 ③ 팀의 ROI 3안 — 운영비 · 편익 1항목을 미리 채웠고, 왜 그렇게 넣었는지는 22_근거, 한 칸씩 흔든 결과는 61_한칸민감도 시트",
    "dest": "roi/roi_kpi_card3.xlsx",
    "site": true,
    "zip": true,
    "order": 5100,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 35851,
+   "sha256": "44584b8124a39979707171eef39a6c091e103ff62c1b9dc26e0e6fe955218e4b"
   },
   {
+   "path": "labs/day6/roi_cards/roi_kpi_card4.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3520,17 +3526,17 @@
     "lab-b"
    ],
    "label": "ROI 완성본 — 카드 ④",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "카드 ④ 팀의 ROI 3안 — 운영비 · 편익 1항목을 미리 채웠고, 왜 그렇게 넣었는지는 22_근거, 한 칸씩 흔든 결과는 61_한칸민감도 시트",
    "dest": "roi/roi_kpi_card4.xlsx",
    "site": true,
    "zip": true,
    "order": 5200,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 35706,
+   "sha256": "88054865b815fd1b00f0305bf4a38350a4c76de4f96a5036467e3c70075de86a"
   },
   {
+   "path": "labs/day6/roi_cards/roi_kpi_card5.xlsx",
    "day": 6,
    "where": "sealed",
    "role": "surprise",
@@ -3539,15 +3545,14 @@
     "lab-b"
    ],
    "label": "ROI 완성본 — 카드 ⑤",
-   "desc": "12/9(수) 09:28 자동 공개",
+   "desc": "카드 ⑤ 팀의 ROI 3안 — 운영비를 켰고 편익은 무형 효과 메모로 두었다. 근거는 22_근거, 한 칸씩 흔든 결과는 61_한칸민감도 시트",
    "dest": "roi/roi_kpi_card5.xlsx",
    "site": true,
    "zip": true,
    "order": 5300,
-   "path": null,
-   "placeholder": true,
    "bundle": "r1",
-   "open_at": "2026-12-09T00:28:00Z"
+   "size": 35688,
+   "sha256": "d0a05c0731fae34839f1de699618d7a56b03b517a1b3fd892426a6417a40787b"
   },
   {
    "day": 6,
@@ -3562,8 +3567,8 @@
    "zip": false,
    "order": 5400,
    "path": "handouts/day6_slides_v5.pdf",
-   "size": 3751283,
-   "sha256": "3234e46c6d378d05bb739897d5d9c01a8f8735ae77dade92e0367a9c93886563",
+   "size": 3749945,
+   "sha256": "7c02646081698f4a82942c81033650dc5d234a9a776cf2ebfd96fc726e2756a8",
    "src_note": "promoted"
   }
  ]
