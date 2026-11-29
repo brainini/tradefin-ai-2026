@@ -451,8 +451,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day1_slides.pdf",
-   "size": 10413220,
-   "sha256": "f10273f3c9c3fe35021157bd1e63100a5a982943335184cba6cb2118eaa318a9"
+   "size": 10415546,
+   "sha256": "778667f131f40c498f3b271013170a227a9f63ac93f3dcc201ad8b749ed30b82"
   },
   {
    "day": 2,
@@ -798,8 +798,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day2_slides.pdf",
-   "size": 11445461,
-   "sha256": "6a9c4bfa0656b60817ca90a5047938686b8b75e1e11931bfe5e90cfe6b53c577"
+   "size": 11447316,
+   "sha256": "a60592ff9adbc8893f5ad9643a295400397bf30a5c88b8990406e2da4db2e102"
   },
   {
    "day": 3,
@@ -1003,8 +1003,8 @@
    "zip": false,
    "order": 1100,
    "path": "handouts/day3_slides.pdf",
-   "size": 10886039,
-   "sha256": "d72e1d9710885b7b9cadd95020c141e9e88345ab2a4a43ea60020e375dd41fba"
+   "size": 10887981,
+   "sha256": "3333c45ab20c9bc95937dc404c6ad7a8536bdefa5c3f574d49a650b585942715"
   },
   {
    "day": 3,
@@ -1894,8 +1894,8 @@
    "zip": false,
    "order": 3200,
    "path": "handouts/day4_slides.pdf",
-   "size": 10257784,
-   "sha256": "b34f44664129017ef48e6091db8134e612bd04666e8f35884d2c63de39792c01"
+   "size": 10259285,
+   "sha256": "b0a43da41cf361a448a77733f0f556c91ac8858cc5467f08b1bb4fe05e883fa8"
   },
   {
    "day": 4,
@@ -2085,8 +2085,8 @@
    "zip": false,
    "order": 4200,
    "path": "handouts/day4_slides_v5.pdf",
-   "size": 7480867,
-   "sha256": "24c7e96e51b6b92a6921955af84605ee79f9eb5934af92cc6f40c57784f68b6b",
+   "size": 7482542,
+   "sha256": "9de64bb864e46af0908a55a9ccacfa7a242bb3c457d614b4f77d585a033c3ced",
    "src_note": "promoted"
   },
   {
@@ -2430,8 +2430,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day5_slides.pdf",
-   "size": 11267708,
-   "sha256": "3a8159fcf8d9aa0ac2e11106c7970396fe5cdc78854a1ca78e2b598d30a9b356"
+   "size": 11269868,
+   "sha256": "e5e2dfefbdb5beb0293665429120582e70afc625a61fa4ad6d74ff86d291c983"
   },
   {
    "day": 5,
@@ -2548,8 +2548,8 @@
    "zip": false,
    "order": 2100,
    "path": "handouts/day5_slides_v5.pdf",
-   "size": 7658385,
-   "sha256": "be0d1e977b169e440a2dc873c294a7b19fe7485beb8543c5e9eab0580034f31f",
+   "size": 7662001,
+   "sha256": "dd1ffa6b8df20a9b1c623f257cd5ab4014ee7bb4b29d67a05f647b355a03662a",
    "src_note": "promoted"
   },
   {
@@ -3206,8 +3206,8 @@
    "zip": false,
    "order": 3400,
    "path": "handouts/day6_slides.pdf",
-   "size": 5729546,
-   "sha256": "56c617a2ae1223c2f9a82c8de5e8db4b50fcce7baa70c960d46a3c8d7b279612",
+   "size": 5732203,
+   "sha256": "a2a352d01383131ff55372de3b03890073adb8dd9c2fb2988d2ac1658bd8da55",
    "src_note": "promoted"
   },
   {
@@ -3562,8 +3562,8 @@
    "zip": false,
    "order": 5400,
    "path": "handouts/day6_slides_v5.pdf",
-   "size": 3747109,
-   "sha256": "dbc89af15ed856cc176abc89e6ef002370f1cf9a6a0449ac840fc863f7cfcb7b",
+   "size": 3751283,
+   "sha256": "3234e46c6d378d05bb739897d5d9c01a8f8735ae77dade92e0367a9c93886563",
    "src_note": "promoted"
   }
  ]

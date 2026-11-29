@@ -41,8 +41,8 @@
    "id": "r5",
    "at": "2026-12-09T09:00:00Z",
    "enc": "sealed/r5.tgz.enc",
-   "enc_sha256": "0f2dcaa5a1a7135027848c4ee3be088a91e0cb9b72b387b63be79b6bcc9b62dd",
-   "bytes": 5611792
+   "enc_sha256": "666628cc3bc626abe80e80f1c2be35c0e8c22d9976519858de74d34fdc7aa915",
+   "bytes": 5614624
   },
   {
    "id": "r6",
