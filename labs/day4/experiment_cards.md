@@ -68,7 +68,7 @@ uv run pytest labs/day4/tests/test_limits_props.py -q --params workbench/day4/da
 
 ### 카드 ⑥ ⑧ ⑨를 견줄 파일
 
-내 모델을 다 풀었으면 **`labs/day4/d4_cards_check.xlsx`**(카드 ⑥ ⑧ ⑨ 확인표 — 같은 가정 · 같은 원장으로 강사 PC에서 푼 값)와 견줍니다. 10/19(월) 14:15부터 받을 수 있습니다(`uv run python tools/get_day_files.py 4`를 한 번 더 · 사이트 카드). 먼저 내 결과를 만든 뒤에 엽니다 — Claude Code에게도 그전에는 읽지 말라고 적어 둡니다.
+내 모델을 다 풀었으면 **`labs/day4/d4_cards_check.xlsx`**(카드 ⑥ ⑧ ⑨ 확인표 — 같은 가정 · 같은 원장으로 강사 PC에서 푼 값)와 견줍니다. 12/7(월) 14:15부터 받을 수 있습니다(`uv run python tools/get_day_files.py 4`를 한 번 더 · 사이트 카드). 먼저 내 결과를 만든 뒤에 엽니다 — Claude Code에게도 그전에는 읽지 말라고 적어 둡니다.
 
 ---
 

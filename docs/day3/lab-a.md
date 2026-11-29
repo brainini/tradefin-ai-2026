@@ -31,7 +31,7 @@ title: 3일차 실습 A — 내 첫 연체 예측 모델
 <div data-tf-map></div>
 </div>
 
-<span class="tf-chip tf-chip--warn">10/16 수업은 실습 C · D</span> 오늘 오후 수업은 [실습 C](lab-c.md) · [실습 D](lab-d.md)로 진행합니다. 이 실습 A는 수업 뒤 선택 자습용입니다 — 쪽과 파일은 그대로입니다.
+<span class="tf-chip tf-chip--warn">12/2 수업은 실습 C · D</span> 오늘 오후 수업은 [실습 C](lab-c.md) · [실습 D](lab-d.md)로 진행합니다. 이 실습 A는 수업 뒤 선택 자습용입니다 — 쪽과 파일은 그대로입니다.
 
 ## 시작 전 확인 {#before}
 
@@ -51,7 +51,7 @@ title: 3일차 실습 A — 내 첫 연체 예측 모델
 
 ## 입력 파일 받기 {#files}
 
-내 저장소에서 `uv run python tools/get_day_files.py 3` 한 번이면 아래 파일이 **같은 경로**(`data/checkpoints/…`)로 들어오고, 고쳐 써도 되는 작업 사본이 `workbench/day3/data/`에 생깁니다(A-1 · 01에서 합니다). 저장소 없이 채팅 경로로 하는 분만 카드에서 받으세요. 카드에 잠금 표시가 있으면 그 시각(10/16(금) 08:30) 뒤에 받습니다 — 2일차 실습의 결과가 들어 있는 파일이라서입니다.
+내 저장소에서 `uv run python tools/get_day_files.py 3` 한 번이면 아래 파일이 **같은 경로**(`data/checkpoints/…`)로 들어오고, 고쳐 써도 되는 작업 사본이 `workbench/day3/data/`에 생깁니다(A-1 · 01에서 합니다). 저장소 없이 채팅 경로로 하는 분만 카드에서 받으세요. 카드에 잠금 표시가 있으면 그 시각(12/2(수) 08:30) 뒤에 받습니다 — 2일차 실습의 결과가 들어 있는 파일이라서입니다.
 
 --8<-- "docs/_snippets/day3/files_lab-a_cards.md"
 
@@ -136,7 +136,7 @@ title: 3일차 실습 A — 내 첫 연체 예측 모델
     - [ ] `data/checkpoints/`의 `d3_start_features.csv` · `d3_features_panel.csv` · `d3_start_scoring.csv`와 `labs/day3/fx_forecast_inputs.csv`가 열린다
     - [ ] A0 요약에 **빼는 열 5개**(`buyer_id` · `ref_date` · `late_30d` · `split_suggested` · `sample_weight`)와 **시드 42**
 
-??? fix "`[열기 전] … 10/16(금) 08:30 이후에 받습니다`가 나와요"
+??? fix "`[열기 전] … 12/2(수) 08:30 이후에 받습니다`가 나와요"
 
     PC 시계가 맞는지 봅니다. 08:30이 지났으면 같은 명령을 다시 실행합니다. 계속 안 되면 위 [입력 파일 받기](#files) 카드나 3일차 ZIP으로 받아 저장소의 같은 경로(`data/checkpoints/`)에 둡니다.
 

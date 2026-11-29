@@ -40,7 +40,7 @@ title: 6일차 실습 B — 증명하고, 남기고, 보여 준다
 
 ## 입력 파일 받기 {#files}
 
-팀 저장소에는 09:28에 받은 파일이 이미 있습니다 — **우리 카드 ROI 완성본**은 `labs/day6/roi_cards/roi_kpi_card{카드}.xlsx`에 들어와 있습니다(`get_day_files.py 6`이 받은 곳). 아래 카드의 'ROI 완성본'은 10/21 09:28에 저절로 열립니다. 양식(템플릿 · 점검표 · 기획서)은 지금 받을 수 있습니다.
+팀 저장소에는 09:28에 받은 파일이 이미 있습니다 — **우리 카드 ROI 완성본**은 `labs/day6/roi_cards/roi_kpi_card{카드}.xlsx`에 들어와 있습니다(`get_day_files.py 6`이 받은 곳). 아래 카드의 'ROI 완성본'은 12/9 09:28에 저절로 열립니다. 양식(템플릿 · 점검표 · 기획서)은 지금 받을 수 있습니다.
 
 --8<-- "docs/_snippets/day6/files_lab-b_cards.md"
 

@@ -80,7 +80,7 @@ title: 4일차 실습 A — 한도 최적화와 스트레스 테스트
         ```
 
     3. `labs/day4/MODEL_SPEC.md`를 미리보기(++ctrl+shift+v++)로 3분 읽습니다 — 1 미리 계산 → 2 결정변수 → 3 목적 → 4 제약 4종 → 5 출력 시트. 오늘 'AI에게 시킬 정책 문장'이 이 한 쪽입니다.
-    4. (선택 1분) 금요일의 내 등급과 오늘 기준 파일을 견줍니다 — Claude Code에 "내 `workbench/day3/outputs/d3_end_scored.csv`의 등급 분포를 `data/checkpoints/d4_start_scored.csv`의 분포와 표로 견줘 줘".
+    4. (선택 1분) 수요일(3일차)의 내 등급과 오늘 기준 파일을 견줍니다 — Claude Code에 "내 `workbench/day3/outputs/d3_end_scored.csv`의 등급 분포를 `data/checkpoints/d4_start_scored.csv`의 분포와 표로 견줘 줘".
 
 !!! ai "AI가 하는 일"
 
@@ -99,7 +99,7 @@ title: 4일차 실습 A — 한도 최적화와 스트레스 테스트
 
 ??? fix "'열기 전'이라고 나와요"
 
-    13:00에는 `[열기 전]` 줄이 **9개 있는 것이 정상**입니다 — 카드 확인표(14:15) · 기대값 테스트 2개(14:45) · 실습 B 파일 5개(15:00) · 기준 결과 워크북(18:00). 그 시각에 같은 명령을 다시 실행하면 새로 열린 파일만 받습니다. 시작 파일(`d4_start_scored.csv` · 엑셀판 모델)까지 '열기 전'이면 10/19(월) 08:30 전이거나 PC 시계가 틀린 것입니다 — 시계를 보고 시각이 지난 뒤 다시 실행합니다.
+    13:00에는 `[열기 전]` 줄이 **9개 있는 것이 정상**입니다 — 카드 확인표(14:15) · 기대값 테스트 2개(14:45) · 실습 B 파일 5개(15:00) · 기준 결과 워크북(18:00). 그 시각에 같은 명령을 다시 실행하면 새로 열린 파일만 받습니다. 시작 파일(`d4_start_scored.csv` · 엑셀판 모델)까지 '열기 전'이면 12/7(월) 08:30 전이거나 PC 시계가 틀린 것입니다 — 시계를 보고 시각이 지난 뒤 다시 실행합니다.
 
 ??? fix "'과정 저장소의 파일 목록을 확인하지 못했습니다'가 나와요"
 
@@ -257,7 +257,7 @@ title: 4일차 실습 A — 한도 최적화와 스트레스 테스트
     <dt>어떻게 만들었나</dt><dd markdown>같은 CSV(`d4_start_scored` · `d4_params`)에서 생성 스크립트가 수식 · 이름 정의 · 해 찾기 모델을 채웠습니다. 수식 칸은 엑셀이 열 때 계산하므로 **파이썬으로 읽으면 비어 있습니다** — 그래서 A3-대조는 숫자가 저장된 칸(16_Compare D열)만 읽게 합니다.</dd>
     </dl>
 
-    [:material-microsoft-excel: 완성본 받기](../downloads/day4/d4_limit_model.xlsx){ .md-button .md-button--primary download data-tf-open="2026-10-18T23:30:00Z" }
+    [:material-microsoft-excel: 완성본 받기](../downloads/day4/d4_limit_model.xlsx){ .md-button .md-button--primary download data-tf-open="2026-12-06T23:30:00Z" }
 
 ??? prompt "프롬프트 A3-대조 — 엑셀판 같은 모델과 잠재가격 맞춰 보기(선택)"
 

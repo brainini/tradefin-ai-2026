@@ -6,7 +6,7 @@
 
     python tools/release_due.py --files-root _files                 # 실제 공개: 때가 된 묶음(곧 될 묶음은 그 시각까지 기다렸다가)
     python tools/release_due.py --files-root _files --verify-all    # 사전 점검(dry-run): 아직 안 풀린 묶음을 모두 풀어 해시만 확인 — 쓰지 않음
-    python tools/release_due.py --files-root _files --dry-run --now 2026-10-21T00:30:00Z   # 그 시각이면 무엇이 풀리나(쓰지 않음)
+    python tools/release_due.py --files-root _files --dry-run --now 2026-12-09T00:30:00Z   # 그 시각이면 무엇이 풀리나(쓰지 않음)
     python tools/release_due.py --files-root _files --force --only r2   # 고른 묶음을 지금 공개(수동 버튼 · 비상)
     옵션  --arm-min 20(곧 때가 될 묶음을 기다리는 최대 분) · --offset-min N(아직 안 나간 묶음 전체를 N분 늦춘다)
 

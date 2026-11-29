@@ -2,10 +2,10 @@
 title: 5일차 — AI 금융 에이전트 및 채권 관리 종합 제어 대시보드 구축
 ---
 
-!!! info "오늘(10/20) 실제 수업은 수업판으로 — [수업판](class.md) · [실습 C](lab-c.md) · [실습 D](lab-d.md) · [강의 슬라이드 PDF](class.md#slides)"
+!!! info "오늘(12/8) 실제 수업은 수업판으로 — [수업판](class.md) · [실습 C](lab-c.md) · [실습 D](lab-d.md) · [강의 슬라이드 PDF](class.md#slides)"
 
 <div class="tf-hero" markdown>
-<span class="tf-eyebrow">5일차 · 10/20(화) · 09:00–17:50 · 웹 · API · 실시간 연동 · DB · RAG · 에이전트 <span class="tf-daystate" data-tf-daystate="5"></span></span>
+<span class="tf-eyebrow">5일차 · 12/8(화) · 09:00–17:50 · 웹 · API · 실시간 연동 · DB · RAG · 에이전트 <span class="tf-daystate" data-tf-daystate="5"></span></span>
 
 # AI 금융 에이전트 및 채권 관리 종합 제어 대시보드 구축
 
@@ -160,7 +160,7 @@ Claude Code는 Pro 이상 구독이나 API(Console) 계정으로 로그인합니
 uv run python tools/get_day_files.py 5
 ```
 
-- 카드에 잠금 표시가 있는 파일은 그 시각 뒤에 받습니다 — `d5_start.csv`와 칸 영향표는 **10/20(화) 08:30**. 그 전에는 명령도 `[열기 전]`으로 알려 주고, 시각이 지난 뒤 같은 명령을 다시 실행하면 새로 열린 파일만 더 받습니다.
+- 카드에 잠금 표시가 있는 파일은 그 시각 뒤에 받습니다 — `d5_start.csv`와 칸 영향표는 **12/8(화) 08:30**. 그 전에는 명령도 `[열기 전]`으로 알려 주고, 시각이 지난 뒤 같은 명령을 다시 실행하면 새로 열린 파일만 더 받습니다.
 - **원본(`data/` · `labs/` · `rag/`)은 고치지 않습니다.** 요구사항 카드 · 톤 표는 `workbench/day5/data/`의 작업 사본에서, 코드는 `scripts/`와 `app/`에, 결과는 `workbench/day5/outputs/`에 둡니다.
 - 저장소 없이 채팅 경로로 하는 분은 아래 카드에서 받습니다 — 맨 위 **`day5_files.zip`**을 받아 압축을 풀면 `D5` 폴더 하나에 지금 열린 파일이 들어 있습니다. 규정 PDF(`hanbit_credit_policy.pdf`)는 압축 파일 안 `rag/corpus/` 폴더에 있습니다 — 실습 A2에서 채팅 프로젝트에 올리는 파일입니다(카드에서 따로 받아도 됩니다).
 
@@ -227,4 +227,4 @@ uv run python tools/get_day_files.py 5
 
 복습은 [용어집 → 5일차](../glossary.md#day5)의 퀴즈로 합니다.
 
-**6일차 · 10/21(수)는 해커톤**입니다. 오늘 만든 규정 챗봇 · 상황판 · 승인 기록 DB · 에이전트의 사고방식이 위기 카드에 대응하는 팀의 도구가 됩니다. 팀 저장소는 오늘 8교시에 조장이 만든 `tradefin-kit-T{조}`에서 시작하니, 오늘 밤 팀원은 초대를 수락하고 README 팀원 표에 한 줄을 쓴 뒤 PR 1건을 올립니다 → [6일차](../day6/index.md) · [오늘의 8교시](lab-b.md#period8). 저녁에 앱 주소 · PR 링크 · `links.md`를 한 번 점검해 두세요.
+**6일차 · 12/9(수)는 해커톤**입니다. 오늘 만든 규정 챗봇 · 상황판 · 승인 기록 DB · 에이전트의 사고방식이 위기 카드에 대응하는 팀의 도구가 됩니다. 팀 저장소는 오늘 8교시에 조장이 만든 `tradefin-kit-T{조}`에서 시작하니, 오늘 밤 팀원은 초대를 수락하고 README 팀원 표에 한 줄을 쓴 뒤 PR 1건을 올립니다 → [6일차](../day6/index.md) · [오늘의 8교시](lab-b.md#period8). 저녁에 앱 주소 · PR 링크 · `links.md`를 한 번 점검해 두세요.

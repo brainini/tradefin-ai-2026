@@ -3,7 +3,7 @@ title: 2일차 — 금융/재무 데이터 전처리 및 리스크 평가지표 
 ---
 
 <div class="tf-hero" markdown>
-<span class="tf-eyebrow">2일차 · 10/15(목) · 09:00–17:50 · 협업 · 정제 · 특성 · SQL · 텍스트 점수화 <span class="tf-daystate" data-tf-daystate="2"></span></span>
+<span class="tf-eyebrow">2일차 · 12/1(화) · 09:00–17:50 · 협업 · 정제 · 특성 · SQL · 텍스트 점수화 <span class="tf-daystate" data-tf-daystate="2"></span></span>
 
 # 금융/재무 데이터 전처리 및 리스크 평가지표 변수화
 
@@ -238,4 +238,4 @@ uv run python tools/get_day_files.py 2
 3. 라벨 일치율이 90%인데 카파가 0.3이라면? — 다수 범주인 low만 맞힌 것입니다.
 
 - **복습**: [용어집 → 2일차](../glossary.md#day2)의 학습 모드 퀴즈로 오늘 용어를 복습합니다.
-- **내일 3일차 · 10/16(금)** — AI 기반 대금 결제 연체 및 바이어 부도 리스크 예측. 불균형 데이터 · LightGBM · 평가지표 · SHAP. 오늘 만든 특성표의 마지막 열 `late_30d`가 내일의 정답 열입니다(150곳 가운데 13곳만 1인 드문 사건). 기준 특성표는 내일 **08:30**에 열리고 아침 첫 명령은 `uv run python tools/get_day_files.py 3`입니다. 나가시기 전에 **내 저장소에서 PR 두 개가 머지됐는지** 한 번만 확인해 주세요 → [3일차](../day3/index.md)
+- **내일 3일차 · 12/2(수)** — AI 기반 대금 결제 연체 및 바이어 부도 리스크 예측. 불균형 데이터 · LightGBM · 평가지표 · SHAP. 오늘 만든 특성표의 마지막 열 `late_30d`가 내일의 정답 열입니다(150곳 가운데 13곳만 1인 드문 사건). 기준 특성표는 내일 **08:30**에 열리고 아침 첫 명령은 `uv run python tools/get_day_files.py 3`입니다. 나가시기 전에 **내 저장소에서 PR 두 개가 머지됐는지** 한 번만 확인해 주세요 → [3일차](../day3/index.md)

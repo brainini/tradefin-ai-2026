@@ -7,7 +7,7 @@
     python tools/sync_site_assets.py --files-root _files    # CI(.github/workflows/pages.yml)가 두 번째 checkout으로 만든 폴더
     python tools/sync_site_assets.py --check                # 아무것도 바꾸지 않고 상태만(색인의 파일이 빠졌으면 종료코드 1)
     python tools/sync_site_assets.py --check-links site     # 빌드한 site/에서 내려받기 링크가 실제 파일을 가리키는지
-    python tools/sync_site_assets.py --now 2026-10-15T07:00:00Z   # 시각을 흉내 내 잠금 · ZIP을 미리 보기(점검용)
+    python tools/sync_site_assets.py --now 2026-12-01T07:00:00Z   # 시각을 흉내 내 잠금 · ZIP을 미리 보기(점검용)
 
 원칙
 - 무엇을 어느 쪽에 보일지는 색인 하나가 정한다(files 브랜치 _index.json — 강사 PC의 instructor/release/files_build.py가 만든다).
@@ -25,7 +25,7 @@
     docs/_snippets/dayN/files_pdf_cards.md      그날 슬라이드 PDF 카드
     docs/_snippets/dayN/files_all_root_cards.md 루트 쪽(docs/*.md)용 — 링크 접두 downloads/dayN/
     docs/_snippets/dayN/files_all.md · files_all_root.md · files_<구역>.md   예전 표(그대로 쓰는 쪽을 위해)
-    docs/_snippets/after/…                      과정 뒤 공개(원천 · 생성기) — 10/21 19:00 뒤 ZIP 카드
+    docs/_snippets/after/…                      과정 뒤 공개(원천 · 생성기) — 12/9 19:00 뒤 ZIP 카드
 """
 
 from __future__ import annotations

@@ -47,12 +47,12 @@ title: 데이터
 
 | 일차 | 시작 파일(강사 공개) | 내가 만들어 내는 것(제출) | 다음 날 시작 파일 |
 |---|---|---|---|
-| [1일차](day1/index.md) · 10/14(수) | 내 저장소의 `data/day1/` — `d1_buyers_raw.xlsx`/`.csv`(153행) · 보고서 발췌 `reports/` · `real_buyers_ratios.csv` · `d1_invoices.csv`(5,033행) | 내 저장소 `workbench/day1/outputs/`의 결과 파일 9종 — 변수 정의서 · EDA 노트북 · 현안 정의서 등(push) | `d2_start.xlsx` |
-| [2일차](day2/index.md) · 10/15(목) | `d2_start.xlsx` · `fx_krw_daily.csv` · `d2_news.csv` · 15:35 `d2_news_answer.csv` — `uv run python tools/get_day_files.py 2` | 내 저장소 `workbench/day2/outputs/d2_end_features.csv`(150행) · 정제 표 · 품질 보고서 · 뉴스 점수 · 평가 · 이슈 1개 · PR 2개(push) | `d3_start_features.csv` + `d3_start_scoring.csv` |
-| [3일차](day3/index.md) · 10/16(금) | `d3_start_features.csv`(300행) · `d3_start_scoring.csv`(150행) · `d3_features_panel.csv`(패널 4,017행) · 오늘의 규칙 `workbench/day3/rules/d3_rules.md` — `uv run python tools/get_day_files.py 3` · 18:00 강사 기준 `d3_end_scored.csv` | 내 저장소 `workbench/day3/outputs/d3_end_scored.csv`(150행 · 6열) · 데이터 카드 · 평가 · 임계값 기록 · 근거 메모 · 환율 구간 · `workbench/day3/notes.md` · PR 1개(push) | `d4_start_scored.csv`(월요일 — 모두 같은 3일차 기준 등급 파일) |
-| [4일차](day4/index.md) · 10/19(월) | `d4_start_scored.csv`(150행) · `d4_params.csv`(정책 숫자 65행) · `d4_scenarios.csv` · `d4_open_inv.csv`(300건) · 한도 워크북 `d4_limit_model.xlsx` · 15:00 `d4_report_input.json` — `uv run python tools/get_day_files.py 4` · 18:00 강사 정답 요약 `d4_end_limits.xlsx` | 내 저장소 `workbench/day4/outputs/`의 한도안 `limits_proposed.xlsx` · `model_card.md` · 스트레스 표 · 보고 파일 · `number_trace.csv` · `redteam.md` + `workbench/day4/experiments.md` · 경보 워크플로와 자동 이슈 · PR 3개(push) | `d5_start.csv` |
-| [5일차](day5/index.md) · 10/20(화) | `d5_start.csv`(300행 이하) — `uv run python tools/get_day_files.py 5` · 규정 PDF · 골든셋 · 질문 목록 · 평가 시트(`rag/`) · 요구사항 카드 · 톤 표(`labs/day5/`)는 이미 저장소에 있음 | 내 저장소 `workbench/day5/outputs/`의 `baseline.md` · `rag_report.md` · `rag_eval.csv` · `f1_at_k.png` · `scripts/rag_lab/` · 환율 타일 · 톤 표 · `receivables.db`(커밋 제외) + `links.md` · 배포한 앱 주소 · PR 3개(push) · 21:00 `plan_draft__T{조}-{번호}.docx`(비공개 폼) | `d6_crisis_pack.xlsx` |
-| [6일차](day6/index.md) · 10/21(수) | `d6_crisis_pack.xlsx` · 위기 카드 · 양식(SOP · ROI · 기획서) | 팀: 저장소 `tradefin-kit-T{조}` **`v1.0` 릴리스** / 개인: `d6_plan__T{조}-{번호}.docx` · `d6_roi__T{조}-{번호}.xlsx` · 사후 진단(비공개 폼) | – |
+| [1일차](day1/index.md) · 11/30(월) | 내 저장소의 `data/day1/` — `d1_buyers_raw.xlsx`/`.csv`(153행) · 보고서 발췌 `reports/` · `real_buyers_ratios.csv` · `d1_invoices.csv`(5,033행) | 내 저장소 `workbench/day1/outputs/`의 결과 파일 9종 — 변수 정의서 · EDA 노트북 · 현안 정의서 등(push) | `d2_start.xlsx` |
+| [2일차](day2/index.md) · 12/1(화) | `d2_start.xlsx` · `fx_krw_daily.csv` · `d2_news.csv` · 15:35 `d2_news_answer.csv` — `uv run python tools/get_day_files.py 2` | 내 저장소 `workbench/day2/outputs/d2_end_features.csv`(150행) · 정제 표 · 품질 보고서 · 뉴스 점수 · 평가 · 이슈 1개 · PR 2개(push) | `d3_start_features.csv` + `d3_start_scoring.csv` |
+| [3일차](day3/index.md) · 12/2(수) | `d3_start_features.csv`(300행) · `d3_start_scoring.csv`(150행) · `d3_features_panel.csv`(패널 4,017행) · 오늘의 규칙 `workbench/day3/rules/d3_rules.md` — `uv run python tools/get_day_files.py 3` · 18:00 강사 기준 `d3_end_scored.csv` | 내 저장소 `workbench/day3/outputs/d3_end_scored.csv`(150행 · 6열) · 데이터 카드 · 평가 · 임계값 기록 · 근거 메모 · 환율 구간 · `workbench/day3/notes.md` · PR 1개(push) | `d4_start_scored.csv`(월요일 — 모두 같은 3일차 기준 등급 파일) |
+| [4일차](day4/index.md) · 12/7(월) | `d4_start_scored.csv`(150행) · `d4_params.csv`(정책 숫자 65행) · `d4_scenarios.csv` · `d4_open_inv.csv`(300건) · 한도 워크북 `d4_limit_model.xlsx` · 15:00 `d4_report_input.json` — `uv run python tools/get_day_files.py 4` · 18:00 강사 정답 요약 `d4_end_limits.xlsx` | 내 저장소 `workbench/day4/outputs/`의 한도안 `limits_proposed.xlsx` · `model_card.md` · 스트레스 표 · 보고 파일 · `number_trace.csv` · `redteam.md` + `workbench/day4/experiments.md` · 경보 워크플로와 자동 이슈 · PR 3개(push) | `d5_start.csv` |
+| [5일차](day5/index.md) · 12/8(화) | `d5_start.csv`(300행 이하) — `uv run python tools/get_day_files.py 5` · 규정 PDF · 골든셋 · 질문 목록 · 평가 시트(`rag/`) · 요구사항 카드 · 톤 표(`labs/day5/`)는 이미 저장소에 있음 | 내 저장소 `workbench/day5/outputs/`의 `baseline.md` · `rag_report.md` · `rag_eval.csv` · `f1_at_k.png` · `scripts/rag_lab/` · 환율 타일 · 톤 표 · `receivables.db`(커밋 제외) + `links.md` · 배포한 앱 주소 · PR 3개(push) · 21:00 `plan_draft__T{조}-{번호}.docx`(비공개 폼) | `d6_crisis_pack.xlsx` |
+| [6일차](day6/index.md) · 12/9(수) | `d6_crisis_pack.xlsx` · 위기 카드 · 양식(SOP · ROI · 기획서) | 팀: 저장소 `tradefin-kit-T{조}` **`v1.0` 릴리스** / 개인: `d6_plan__T{조}-{번호}.docx` · `d6_roi__T{조}-{번호}.xlsx` · 사후 진단(비공개 폼) | – |
 
 - **제출 파일 이름 규칙**: `{파일}__T{조}-{번호}.{확장자}` — 밑줄 두 개, 대문자 T, 번호는 두 자리(예: 2조 7번 → `plan_draft__T2-07.docx` — 1–5일차 실습 결과는 내 저장소에 push · PR하므로 이 이름을 쓰지 않고, 비공개 폼으로 내는 기획서만 이 이름을 씁니다).
 - 각 일차의 받을 파일은 그날 쪽의 **파일 받기** 카드에 있습니다. 정답이 담긴 비교 기준 파일은 정한 시각 전까지 잠금 표시(<span class="tf-chip tf-chip--lock">15:35 공개</span>)로 보이고, 시각이 지나면 저절로 받기 단추로 바뀝니다 → [자료는 언제 열리나](course.md#release).
@@ -229,7 +229,7 @@ SEC 발췌는 영어 원문을 고치지 않았고(둥근 따옴표만 곧은 �
 
 ### 과정이 끝난 뒤 — 원천 데이터와 생성기 {#after}
 
-합성 데이터의 원천(`data/raw/`)과 과정 데이터를 만든 생성 코드는 과정이 끝나는 **10/21(수) 19:00에 자동으로 공개**됩니다. 그때 아래 카드가 받기 단추로 바뀝니다(1–3분 뒤 새로 고침).
+합성 데이터의 원천(`data/raw/`)과 과정 데이터를 만든 생성 코드는 과정이 끝나는 **12/9(수) 19:00에 자동으로 공개**됩니다. 그때 아래 카드가 받기 단추로 바뀝니다(1–3분 뒤 새로 고침).
 
 --8<-- "docs/_snippets/after/files_all_root_cards.md"
 

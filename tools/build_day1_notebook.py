@@ -79,7 +79,7 @@ CELLS = [
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<org>/tradefin-ai-2026/blob/main/labs/day1/d1_challenge.ipynb)
 
-**생성형 AI 기반 무역 금융 리스크 최적화 과정 · Day1 (2026-10-14) · Challenge 트랙**
+**생성형 AI 기반 무역 금융 리스크 최적화 과정 · Day1 (2026-11-30) · Challenge 트랙**
 
 오늘 실습 두 개를 코드로 한 번 더 합니다. Basic 실습에서 AI가 낸 숫자를, 여기서는 **직접 계산한 숫자로 검산**합니다.
 

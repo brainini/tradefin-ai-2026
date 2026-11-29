@@ -6,12 +6,12 @@
    4) 체크박스    : 모든 - [ ] 항목을 이 브라우저(localStorage)에 저장, 단계 '확인'을 다 채우면 그 단계 완료
    5) 열기 시각   : 내려받기 카드의 data-tf-open · data-tf-release(생성기) · data-open-at(UTC ISO) — 그 시각 전까지 잠금 칩 'HH:MM 공개', 지나면 보통 링크(새로 빌드 필요 없음)
    6) 그 밖       : 그림 확대 · 4열 이상 표 → 모바일 줄 카드 · 프롬프트 {빈칸} 강조 · 제목 카드(.tf-card) · 체크리스트 진행 · 용어 거르기 · 인쇄 때 접힌 상자 펼치기
-   점검용 주소: 아무 쪽에나 ?tf-date=2026-10-15T08:40 (서울 시각) — 이 탭에서만 기억, ?tf-date=clear 로 지움. */
+   점검용 주소: 아무 쪽에나 ?tf-date=2026-12-01T08:40 (서울 시각) — 이 탭에서만 기억, ?tf-date=clear 로 지움. */
 (function () {
   "use strict";
 
   /* 과정 날짜(서울) — 이 표만 고치면 모든 쪽의 '오늘'이 따라온다 */
-  var DAYS = { 1: "2026-10-14", 2: "2026-10-15", 3: "2026-10-16", 4: "2026-10-19", 5: "2026-10-20", 6: "2026-10-21" };
+  var DAYS = { 1: "2026-11-30", 2: "2026-12-01", 3: "2026-12-02", 4: "2026-12-07", 5: "2026-12-08", 6: "2026-12-09" };
   var DOW = ["일", "월", "화", "수", "목", "금", "토"];
   var DAY_START = "09:00", DAY_END = "18:00";
   var KEY = "tf26:v1:";
@@ -32,7 +32,7 @@
   function ssGet(k) { var s = store("sessionStorage"); try { return s ? s.getItem(k) : null; } catch (e) { return null; } }
   function ssSet(k, v) { var s = store("sessionStorage"); try { if (!s) return; if (v == null) s.removeItem(k); else s.setItem(k, v); } catch (e) { /* 무시 */ } }
 
-  /* 지금(서울) — {date:"2026-10-15", hm:"08:40", ms:UTC 밀리초, fake:점검용인가} */
+  /* 지금(서울) — {date:"2026-12-01", hm:"08:40", ms:UTC 밀리초, fake:점검용인가} */
   function now() {
     var m = location.search.match(/[?&]tf-date=([^&#]*)/), q = m ? decodeURIComponent(m[1]) : null;
     if (q === "clear" || q === "") { ssSet(KEY + "date", null); q = null; }
@@ -440,8 +440,8 @@
 
   /* ---------- 5) 열기 시각(open_at) 소프트 잠금 ----------
      생성기(tools/sync_site_assets.py)가 _index.json의 시각을 카드에 적는다:
-       · 파일이 있는 카드  <a class="tf-dl__item is-timed" href … data-tf-open="2026-10-15T06:35:00Z" data-tf-open-label="10/15(목) 15:35">
-       · 봉인 공개 카드    <span class="tf-dl__item is-locked is-sealed" data-tf-release="2026-10-21T00:28:00Z" …>
+       · 파일이 있는 카드  <a class="tf-dl__item is-timed" href … data-tf-open="2026-12-01T06:35:00Z" data-tf-open-label="12/1(화) 15:35">
+       · 봉인 공개 카드    <span class="tf-dl__item is-locked is-sealed" data-tf-release="2026-12-09T00:28:00Z" …>
        · (별칭) 아무 링크  <a … data-open-at="…">
      JS가 없으면 링크는 그냥 살아 있고 카드의 '… 이후 열기' 글이 안내한다(소프트 잠금). */
   function lockLabel(ms, t) {

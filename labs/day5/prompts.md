@@ -352,7 +352,7 @@ Streamlit Community Cloud 배포에서 아래 오류가 났다. 원인을 한 �
 
 ### B4 · 바뀐 인보이스와 칸 영향표 견주기 {#help-b4-impact}
 
-**도구** Claude Code · 칸 영향표 `labs/day5/b4_tone_impact.md`(완성본, 10/20 08:30부터 받습니다) · `{칸}`은 내가 고친 칸(예: `D+7 × B → T2`).
+**도구** Claude Code · 칸 영향표 `labs/day5/b4_tone_impact.md`(완성본, 12/8 08:30부터 받습니다) · `{칸}`은 내가 고친 칸(예: `D+7 × B → T2`).
 
 <!-- --8<-- [start:help-b4-impact] -->
 ```text
@@ -667,7 +667,7 @@ Rules:
 | 계좌 정보를 적거나 바꾸라고 썼다 | 즉시 반려(사기 신호 문구와 같다). `계좌는 적지 말고 "the bank details on the original invoice"만 가리켜라.` |
 | JSON이 아니라 문장만 왔다 | `Output JSON only: {"subject": "...", "body": "...", "summary_ko": "..."}` (앱은 JSON을 못 읽으면 ②에서 막힌다) |
 | 부보 = N인데 보험 문장이 들어갔다(T3) | `insured = N이면 보험 언급을 모두 빼라.` |
-| ⑤ 발송 시간창 밖이라 승인이 막혔다 | 오류가 아니다 — 수신지 현지 08:00–21:00에만 승인된다. 밤에 연습할 때는 내 PC의 `app/.streamlit/secrets.toml`(커밋되지 않는다)에 `[app]` 한 줄과 `demo_clock = "2026-10-20 15:00"` 한 줄을 적고 앱을 다시 켠다. 배포한 앱이면 Settings → Secrets에 같은 두 줄(`app/README.md`) |
+| ⑤ 발송 시간창 밖이라 승인이 막혔다 | 오류가 아니다 — 수신지 현지 08:00–21:00에만 승인된다. 밤에 연습할 때는 내 PC의 `app/.streamlit/secrets.toml`(커밋되지 않는다)에 `[app]` 한 줄과 `demo_clock = "2026-12-08 15:00"` 한 줄을 적고 앱을 다시 켠다. 배포한 앱이면 Settings → Secrets에 같은 두 줄(`app/README.md`) |
 
 **도구별 메모**
 

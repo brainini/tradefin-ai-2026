@@ -3,10 +3,10 @@ hide:
   - toc
 ---
 
-!!! info "4–6일차(10/19–21) 실제 수업은 수업판으로 — [4일차 수업판](day4/class.md) · [5일차 수업판](day5/class.md) · [6일차 수업판 해커톤](day6/hack.md). 아래 4–6일차 카드와 하루 시간표(실습 A · B)는 인쇄본 계획(참고)입니다."
+!!! info "4–6일차(12/7–9) 실제 수업은 수업판으로 — [4일차 수업판](day4/class.md) · [5일차 수업판](day5/class.md) · [6일차 수업판 해커톤](day6/hack.md). 아래 4–6일차 카드와 하루 시간표(실습 A · B)는 인쇄본 계획(참고)입니다."
 
 <div class="tf-hero tf-home" markdown>
-<span class="tf-eyebrow">2026-10-14(수) – 10-21(수) · 주말 빼고 6일 · 매일 09:00–18:00 · 대전</span>
+<span class="tf-eyebrow">2026-11-30(월) – 12-02(수) · 12-07(월) – 12-09(수) · 6일 · 매일 09:00–18:00 · 서울 구로 · 생각공장</span>
 
 # 생성형 AI 기반 무역 금융 리스크 최적화 과정
 
@@ -45,7 +45,7 @@ hide:
 
 -   :material-map-marker-outline:{ .lg .middle } **강의장**
 
-    대전 · <span data-tf-link="venue"></span><br><small>매일 08:40부터 설치 · 로그인 점검</small>
+    서울 구로 · 생각공장 · <span data-tf-link="venue"></span><br><small>매일 08:40부터 설치 · 로그인 점검</small>
 
 </div>
 
@@ -55,7 +55,7 @@ hide:
 
 <div class="grid cards tf-days" markdown>
 
--   <span class="tf-day-no" data-tf-day="1">1일차 · 10/14(수)</span> <span class="tf-chip">탐색</span>
+-   <span class="tf-day-no" data-tf-day="1">1일차 · 11/30(월)</span> <span class="tf-chip">탐색</span>
 
     **무역 금융 AI 트렌드 및 글로벌 바이어 데이터 탐색**
 
@@ -64,7 +64,7 @@ hide:
     [개요](day1/index.md) · [이론](day1/theory.md) · [실습 A](day1/lab-a.md) · [실습 B](day1/lab-b.md)
     { .tf-day-links }
 
--   <span class="tf-day-no" data-tf-day="2">2일차 · 10/15(목)</span> <span class="tf-chip">정제 · 특성</span>
+-   <span class="tf-day-no" data-tf-day="2">2일차 · 12/1(화)</span> <span class="tf-chip">정제 · 특성</span>
 
     **금융/재무 데이터 전처리 및 리스크 평가지표 변수화**
 
@@ -73,7 +73,7 @@ hide:
     [개요](day2/index.md) · [이론](day2/theory.md) · [실습 A](day2/lab-a.md) · [실습 B](day2/lab-b.md)
     { .tf-day-links }
 
--   <span class="tf-day-no" data-tf-day="3">3일차 · 10/16(금)</span> <span class="tf-chip">예측</span>
+-   <span class="tf-day-no" data-tf-day="3">3일차 · 12/2(수)</span> <span class="tf-chip">예측</span>
 
     **AI 기반 대금 결제 연체 및 바이어 부도 리스크 예측**
 
@@ -82,7 +82,7 @@ hide:
     [개요](day3/index.md) · [이론](day3/theory.md) · [실습 A](day3/lab-a.md) · [실습 B](day3/lab-b.md)
     { .tf-day-links }
 
--   <span class="tf-day-no" data-tf-day="4">4일차 · 10/19(월)</span> <span class="tf-chip">결정</span>
+-   <span class="tf-day-no" data-tf-day="4">4일차 · 12/7(월)</span> <span class="tf-chip">결정</span>
 
     **수출채권 회수 전략 최적화 및 조기 경보 시뮬레이션**
 
@@ -91,7 +91,7 @@ hide:
     [개요](day4/index.md) · [이론](day4/theory.md) · [실습 A](day4/lab-a.md) · [실습 B](day4/lab-b.md)
     { .tf-day-links }
 
--   <span class="tf-day-no" data-tf-day="5">5일차 · 10/20(화)</span> <span class="tf-chip">서비스</span>
+-   <span class="tf-day-no" data-tf-day="5">5일차 · 12/8(화)</span> <span class="tf-chip">서비스</span>
 
     **AI 금융 에이전트 및 채권 관리 종합 제어 대시보드 구축**
 
@@ -100,7 +100,7 @@ hide:
     [개요](day5/index.md) · [이론](day5/theory.md) · [실습 A](day5/lab-a.md) · [실습 B](day5/lab-b.md)
     { .tf-day-links }
 
--   <span class="tf-day-no" data-tf-day="6">6일차 · 10/21(수)</span> <span class="tf-chip">도입 · 해커톤</span>
+-   <span class="tf-day-no" data-tf-day="6">6일차 · 12/9(수)</span> <span class="tf-chip">도입 · 해커톤</span>
 
     **실전 적응력 고도화 및 자사 솔루션 도입 기획**
 
@@ -111,9 +111,9 @@ hide:
 
 </div>
 
-!!! note "주말이 끼어 있어요"
+!!! note "3일차 뒤 나흘을 쉬어요"
 
-    3일차(10/16 금)와 4일차(10/19 월) 사이에 주말이 있습니다. 금요일 실습 파일은 꼭 push해 두세요. 못 했어도 괜찮습니다 — 4일차는 모두 같은 시작 파일로 출발하고, 내 저장소에서 `uv run python tools/get_day_files.py 4` 한 줄로 받아 바로 합류합니다.
+    3일차(12/2 수)와 4일차(12/7 월) 사이에 나흘(12/3 목 – 12/6 일)을 쉽니다. 3일차 실습 파일은 꼭 push해 두세요. 못 했어도 괜찮습니다 — 4일차는 모두 같은 시작 파일로 출발하고, 내 저장소에서 `uv run python tools/get_day_files.py 4` 한 줄로 받아 바로 합류합니다.
 
 ## 하루는 이렇게 흘러갑니다 {#day-flow}
 

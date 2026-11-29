@@ -3,7 +3,7 @@ title: 1일차 — 무역 금융 AI 트렌드 및 글로벌 바이어 데이터 
 ---
 
 <div class="tf-hero" markdown>
-<span class="tf-eyebrow">1일차 · 10/14(수) · 09:00–17:50 · 원리 · 도구 · 환경 · 데이터 <span class="tf-daystate" data-tf-daystate="1"></span></span>
+<span class="tf-eyebrow">1일차 · 11/30(월) · 09:00–17:50 · 원리 · 도구 · 환경 · 데이터 <span class="tf-daystate" data-tf-daystate="1"></span></span>
 
 # 무역 금융 AI 트렌드 및 글로벌 바이어 데이터 탐색
 
@@ -239,4 +239,4 @@ title: 1일차 — 무역 금융 AI 트렌드 및 글로벌 바이어 데이터 
 </div>
 
 - **복습** — [용어집 → 1일차](../glossary.md#day1)의 학습 모드 퀴즈로 오늘 용어를 복습합니다.
-- **내일 2일차 · 10/15(목)** — 금융/재무 데이터 전처리 및 리스크 평가지표 변수화. 첫 장은 Git 협업입니다 — 이슈 → 브랜치 → PR → 리뷰 → 머지를 직접 해 보고, worktree로 Claude Code 세션 두 개를 나란히 돌립니다. 아침 첫 명령은 `uv run python tools/get_day_files.py 2`입니다. 나가시기 전에 오늘 push가 GitHub에 올라갔는지 한 번만 확인해 주세요 → [2일차](../day2/index.md)
+- **내일 2일차 · 12/1(화)** — 금융/재무 데이터 전처리 및 리스크 평가지표 변수화. 첫 장은 Git 협업입니다 — 이슈 → 브랜치 → PR → 리뷰 → 머지를 직접 해 보고, worktree로 Claude Code 세션 두 개를 나란히 돌립니다. 아침 첫 명령은 `uv run python tools/get_day_files.py 2`입니다. 나가시기 전에 오늘 push가 GitHub에 올라갔는지 한 번만 확인해 주세요 → [2일차](../day2/index.md)

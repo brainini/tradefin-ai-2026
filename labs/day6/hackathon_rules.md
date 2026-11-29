@@ -1,6 +1,6 @@
 # 6일차 해커톤 규칙 한 장
 
-> 2026-10-21(수) 09:00–18:00 · 4인 × 5팀 · 종일 실습(강의 대신 짧은 브리핑 네 번) · 팀마다 A4 2장 인쇄 · 심사 기준은 [`judging_rubric.md`](judging_rubric.md), 역할은 [`role_cards.md`](role_cards.md)
+> 2026-12-09(수) 09:00–18:00 · 4인 × 5팀 · 종일 실습(강의 대신 짧은 브리핑 네 번) · 팀마다 A4 2장 인쇄 · 심사 기준은 [`judging_rubric.md`](judging_rubric.md), 역할은 [`role_cards.md`](role_cards.md)
 
 ## 규칙 6가지
 

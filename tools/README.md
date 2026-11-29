@@ -2,7 +2,7 @@
 
 (가상) 한빛정밀(주) 합성 데이터를 만들어 Day별 파일로 나누는 파이프라인, 과정 사이트를 빌드하는 도구, 수강생이 매일 아침 쓰는 '그날 파일 받기'(`get_day_files.py`)가 들어 있습니다. 옛 Challenge 노트북 · Orange 워크플로 · Dify · n8n 생성기는 이번 과정에서 쓰지 않으며, 표에 '쓰지 않음'으로 적었습니다. 명령은 모두 **저장소 루트**에서 실행합니다.
 
-> **과정 중에는 일부 파일이 이 저장소(main)에 없습니다.** 2일차부터의 수업 파일은 같은 저장소의 `files` 브랜치에 있고 `get_day_files.py N`이 받습니다. 실습의 정답(숨은 등급·심어 둔 결함·시나리오·정답 문구)이 들어 있는 생성기 설정과 생성기 · 원천은 `.gitignore` 2절로 막혀 있다가 **2026-10-21 19:00에 `files` 브랜치로 자동 공개**됩니다(아래 '과정 뒤 공개' 표, 봉인 묶음 r6).
+> **과정 중에는 일부 파일이 이 저장소(main)에 없습니다.** 2일차부터의 수업 파일은 같은 저장소의 `files` 브랜치에 있고 `get_day_files.py N`이 받습니다. 실습의 정답(숨은 등급·심어 둔 결함·시나리오·정답 문구)이 들어 있는 생성기 설정과 생성기 · 원천은 `.gitignore` 2절로 막혀 있다가 **2026-12-09 19:00에 `files` 브랜치로 자동 공개**됩니다(아래 '과정 뒤 공개' 표, 봉인 묶음 r6).
 
 ## 지금 쓸 수 있는 도구
 
@@ -54,7 +54,7 @@ python -m pytest app/tests -q                     # 앱 모의 모드 끝까지(
 
 ## 과정 뒤 공개 — 지금 저장소에 없는 파일
 
-아래 파일은 `.gitignore` 2절에 있어 main에는 없고, **2026-10-21 19:00에 봉인 묶음 r6로 `files` 브랜치에 자동 공개**됩니다(결함 기록 `data/raw/dirty_log.csv`와 `lint_tokens_private.json`은 제외). 위 표의 '안 된다' 도구와 아래 순서는 그 뒤에 `files` 브랜치를 받아(`git fetch origin files && git checkout origin/files -- data/raw tools`) 돌릴 수 있습니다.
+아래 파일은 `.gitignore` 2절에 있어 main에는 없고, **2026-12-09 19:00에 봉인 묶음 r6로 `files` 브랜치에 자동 공개**됩니다(결함 기록 `data/raw/dirty_log.csv`와 `lint_tokens_private.json`은 제외). 위 표의 '안 된다' 도구와 아래 순서는 그 뒤에 `files` 브랜치를 받아(`git fetch origin files && git checkout origin/files -- data/raw tools`) 돌릴 수 있습니다.
 
 | 파일 | 역할 | 왜 지금은 없나 |
 |---|---|---|
@@ -106,7 +106,7 @@ python tools/build_day6_pack.py               # 18) Day6 해커톤 팩 · 팀 �
 python tools/validate_data.py                 # 19) 다시 검사 — V01~V23 + C08·C09(Day2·3 · 사슬) + Day4 D401~D408 + Day5 C03~C07 + Day6 D601~D607
 ```
 
-- Day4 수강생용 사전 행: `config.yaml` `day4.learner_dictionary`(기본 `false` — 강사용 전체 사전에는 늘 들어 있다). 켜려면 `true`로 바꾸고 `build_checkpoints.py`를 다시 돌린다 — 학생 사본이 만들어지기(10/14 13:20) 전에.
+- Day4 수강생용 사전 행: `config.yaml` `day4.learner_dictionary`(기본 `false` — 강사용 전체 사전에는 늘 들어 있다). 켜려면 `true`로 바꾸고 `build_checkpoints.py`를 다시 돌린다 — 학생 사본이 만들어지기(11/30 13:20) 전에.
 - `build_checkpoints.py`를 다시 돌려도 `_manifest.json`의 `day4`·`day5` 절은 지워지지 않는다(뒤 단계가 덧붙인 절을 보존).
 - Day6: 팀–카드 배정은 고정(1조 ← 카드 ① … 5조 ← ⑤)으로 `python tools/build_day6_pack.py --assign 1=1,2=2,3=3,4=4,5=5`를 돌려 봉인했다(공개 `_manifest.json`에는 배정표를 적지 않는다). 카드 · 팩 · 인젝트는 봉인 묶음으로 `files` 브랜치에 있다가 09:28 · 11:15 · 11:30 · 13:15에 자동으로 풀린다(`.github/workflows/d6-release.yml`). 생성기를 다시 돌렸으면 강사 PC에서 `instructor/release/seal.py`로 다시 봉인한다.
 - Day5 수강생용 사전 행: `config.yaml` `day5.learner_dictionary`(기본 `false`). 켜려면 `true`로 바꾸고 `build_day5.py`를 다시 돌린다(사전을 덧붙여 고친다 — `build_checkpoints.py`를 다시 돌렸다면 그 뒤에 `build_day5.py`도 다시). Day4 정답본이 바뀌면 `build_day5.py`를 다시 돌린다(`limit_usd` 출처).

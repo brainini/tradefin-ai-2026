@@ -38,7 +38,7 @@ title: 5일차 실습 B — 환율 상황판 · 독촉 워크플로 · 배포 ·
 
 ## 입력 파일 받기 {#files}
 
-앱 · 요구사항 카드 · 톤 표 · 링크 양식은 **이미 내 저장소에 있습니다**. 기본 원장 `d5_start.csv`와 앞선 날의 결과(`d3_*` · `d4_*` · `models/`)는 B1의 `get_day_files.py 5`가 같은 경로로 받습니다 — 카드에 잠금 표시가 있으면 그 시각(10/20 08:30) 뒤에 받습니다. 저장소 없이 [채팅 경로](#chat-path)로 하는 분만 아래에서 받으세요.
+앱 · 요구사항 카드 · 톤 표 · 링크 양식은 **이미 내 저장소에 있습니다**. 기본 원장 `d5_start.csv`와 앞선 날의 결과(`d3_*` · `d4_*` · `models/`)는 B1의 `get_day_files.py 5`가 같은 경로로 받습니다 — 카드에 잠금 표시가 있으면 그 시각(12/8 08:30) 뒤에 받습니다. 저장소 없이 [채팅 경로](#chat-path)로 하는 분만 아래에서 받으세요.
 
 --8<-- "docs/_snippets/day5/files_lab-b_cards.md"
 
@@ -131,7 +131,7 @@ title: 5일차 실습 B — 환율 상황판 · 독촉 워크플로 · 배포 ·
 
 ??? fix "⓪에 '먼저 ① 업로드·전처리에서 원장을…' 경고가 떠요"
 
-    `d5_start.csv`가 아직 없습니다. `uv run python tools/get_day_files.py 5`를 다시 실행합니다(10/20 08:30 전이면 `[열기 전]` — 수업 날에는 이미 열려 있습니다). 그래도 없으면 위 카드에서 받아 `data/checkpoints/`에 둡니다.
+    `d5_start.csv`가 아직 없습니다. `uv run python tools/get_day_files.py 5`를 다시 실행합니다(12/8 08:30 전이면 `[열기 전]` — 수업 날에는 이미 열려 있습니다). 그래도 없으면 위 카드에서 받아 `data/checkpoints/`에 둡니다.
 
 ??? fix "포트가 사용 중이에요 · 브라우저가 안 열려요"
 
@@ -315,12 +315,12 @@ title: 5일차 실습 B — 환율 상황판 · 독촉 워크플로 · 배포 ·
 !!! file "완성본 제공 — b4_tone_impact.md (톤 표 칸 영향표)"
 
     <dl markdown>
-    <dt>무엇</dt><dd markdown>톤 표의 칸마다 9/30 대상 수와, 템플릿을 바꾸면 **바뀌는 인보이스**(전 → 후)와 초안 대상 수. 저장소에서는 `labs/day5/b4_tone_impact.md`입니다. 이 파일은 **10/20(화) 08:30에 열립니다** — 인보이스별 판정이 들어 있어 기본 원장과 같은 시각에 엽니다.</dd>
+    <dt>무엇</dt><dd markdown>톤 표의 칸마다 9/30 대상 수와, 템플릿을 바꾸면 **바뀌는 인보이스**(전 → 후)와 초안 대상 수. 저장소에서는 `labs/day5/b4_tone_impact.md`입니다. 이 파일은 **12/8(화) 08:30에 열립니다** — 인보이스별 판정이 들어 있어 기본 원장과 같은 시각에 엽니다.</dd>
     <dt>왜</dt><dd markdown>'고쳤는데 아무것도 안 바뀐다' · '초안 대상이 줄었다'에서 막히지 않게 하려고. 대상이 0건인 칸, '이미 보낸 단계'로 빠지는 건이 미리 보입니다.</dd>
     <dt>어떻게 만들었나</dt><dd markdown>기본 원장을 앱과 같은 정제로 읽고, 앱의 판정 코드(`route()`)에 '템플릿 번호를 단계로 읽는' 해석을 더해 칸마다 다른 템플릿을 넣어 다시 판정했습니다 — 그다음 앱의 '이미 보낸 단계' 규칙은 그대로 적용.</dd>
     </dl>
 
-    [:material-download: 칸 영향표 받기](../downloads/day5/b4_tone_impact.md){ .md-button .md-button--primary download="b4_tone_impact.md" data-tf-open="2026-10-19T23:30:00Z" }
+    [:material-download: 칸 영향표 받기](../downloads/day5/b4_tone_impact.md){ .md-button .md-button--primary download="b4_tone_impact.md" data-tf-open="2026-12-07T23:30:00Z" }
 
 ??? prompt "도움 문장 — 바뀐 인보이스와 칸 영향표 견주기(Claude Code)"
 
@@ -352,7 +352,7 @@ title: 5일차 실습 B — 환율 상황판 · 독촉 워크플로 · 배포 ·
 
 ??? fix "[승인]이 안 눌려요"
 
-    가드레일에 ❌가 있거나 승인자 칸이 비었습니다. 밤에 혼자 연습할 때는 ⑤ 발송 시간창(수신지 현지 08–21시)에 걸립니다 — 내 PC의 `app/.streamlit/secrets.toml`(커밋되지 않는 파일)에 두 줄 `[app]` · `demo_clock = "2026-10-20 15:00"`을 적고 앱을 다시 켭니다. 배포한 앱은 Settings → Secrets에 같은 두 줄.
+    가드레일에 ❌가 있거나 승인자 칸이 비었습니다. 밤에 혼자 연습할 때는 ⑤ 발송 시간창(수신지 현지 08–21시)에 걸립니다 — 내 PC의 `app/.streamlit/secrets.toml`(커밋되지 않는 파일)에 두 줄 `[app]` · `demo_clock = "2026-12-08 15:00"`을 적고 앱을 다시 켭니다. 배포한 앱은 Settings → Secrets에 같은 두 줄.
 
 <p class="tf-check"><time>15:50</time> 손 점검 — 독촉 워크플로: 고친 톤 규칙대로 초안 · 승인 1 · 반려 1 · 감사로그 2행</p>
 

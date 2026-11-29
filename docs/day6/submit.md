@@ -16,7 +16,7 @@ title: 6일차 제출
 
 | 마감 | 누가 | 무엇 | 어디로 |
 |---|---|---|---|
-| **5일차(10/20) 21:00** | 개인 | 기획서 초안 `plan_draft__T{조}-{번호}.docx`(1–6장) | <span data-tf-link="plan_form">개인 제출 비공개 폼</span> |
+| **5일차(12/8) 21:00** | 개인 | 기획서 초안 `plan_draft__T{조}-{번호}.docx`(1–6장) | <span data-tf-link="plan_form">개인 제출 비공개 폼</span> |
 | **6일차 15:50** | 팀 | 솔루션 킷 `tradefin-kit-T{조}` 릴리스 `v1.0` 링크 | <span data-tf-link="team_form">팀 제출 폼</span> |
 | **6일차 17:05** | 개인 | 사후 진단 · 동료 투표 | <span data-tf-link="post_survey" data-tf-empty="사후 진단 폼">사후 진단 폼</span> · <span data-tf-link="peer_form" data-tf-empty="동료 피드백 · 투표 폼">동료 피드백 · 투표 폼</span> — 주소는 수업 중 화면(QR) · 오픈채팅 공지, 안 열리면 [종이 양식](judging.md#files) |
 | **6일차 17:50** | 개인 | 최종 기획서 `d6_plan__T{조}-{번호}.docx`(11장) · 나만의 KPI · ROI `d6_roi__T{조}-{번호}.xlsx` | <span data-tf-link="plan_form">개인 제출 비공개 폼</span> |

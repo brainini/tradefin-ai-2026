@@ -32,7 +32,7 @@ title: 3일차 실습 B — 등급 · 근거 · 환율
 <div data-tf-map></div>
 </div>
 
-<span class="tf-chip tf-chip--warn">10/16 수업은 실습 C · D</span> 오늘 오후 수업은 [실습 C](lab-c.md) · [실습 D](lab-d.md)로 진행합니다. 이 실습 B는 수업 뒤 선택 자습용입니다 — 쪽과 파일은 그대로입니다.
+<span class="tf-chip tf-chip--warn">12/2 수업은 실습 C · D</span> 오늘 오후 수업은 [실습 C](lab-c.md) · [실습 D](lab-d.md)로 진행합니다. 이 실습 B는 수업 뒤 선택 자습용입니다 — 쪽과 파일은 그대로입니다.
 
 ## 입력 파일 받기 {#files}
 
@@ -129,8 +129,8 @@ title: 3일차 실습 B — 등급 · 근거 · 환율
     <dt>어떻게 만들었나</dt><dd markdown>실습 A의 A2 설정 그대로(학습 212행 · LightGBM · 시드 42) 한 번 학습한 모델로 150곳 점수와 시험 88행 예측을 소수 4자리로 넣고, t = 0.17(비용 5:1의 이론값 1/6) · `IFS` 등급 수식(가장 위험한 C부터 검사) · 조건부 서식 · `COUNTIF` 분포(피벗과 같은 값) · 단조성 표를 **수식으로** 넣었습니다. 수식과 계산값을 함께 저장해 AI가 파일을 읽어도 값이 보이고, 모든 숫자는 파이썬으로 같은 규칙을 다시 계산해 맞췄습니다.</dd>
     </dl>
 
-    [완성본 엑셀 받기](../downloads/day3/d3_grade_banding_example.xlsx){ .md-button .md-button--primary download data-tf-open="2026-10-15T23:30:00Z" }
-    [같은 값 CSV 받기](../downloads/day3/d3_grade_example.csv){ .md-button download data-tf-open="2026-10-15T23:30:00Z" }
+    [완성본 엑셀 받기](../downloads/day3/d3_grade_banding_example.xlsx){ .md-button .md-button--primary download data-tf-open="2026-12-01T23:30:00Z" }
+    [같은 값 CSV 받기](../downloads/day3/d3_grade_example.csv){ .md-button download data-tf-open="2026-12-01T23:30:00Z" }
 
 !!! me "내가 할 일"
 
@@ -489,7 +489,7 @@ title: 3일차 실습 B — 등급 · 근거 · 환율
 
 ### B-2 · 04 16:45 저장 확인: 150행 · 6열 · UTF-8 → 커밋 · push (16:40–16:45) { #b2-4 .step data-tool="터미널 · Claude Code · Git" }
 
-**왜** 금요일 저장은 줄이지 않습니다 — 월요일에 모두 같은 3일차 기준 등급 파일로 한도 계산을 시작하면서 **내 결과와 견주기** 때문입니다. 저장 점검 → **B6** 재현 메모 → 커밋 · push
+**왜** 쉬기 전 저장은 줄이지 않습니다 — 월요일에 모두 같은 3일차 기준 등급 파일로 한도 계산을 시작하면서 **내 결과와 견주기** 때문입니다. 저장 점검 → **B6** 재현 메모 → 커밋 · push
 
 **오늘 남길 것과 저장할 곳**(슬라이드 65) — 오늘 폴더 = `workbench/day3`, 결과 파일은 `outputs`, `notes.md`만 폴더 바로 아래.
 

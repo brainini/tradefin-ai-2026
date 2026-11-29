@@ -73,7 +73,7 @@ KIT = (REPO / "CLAUDE.md").is_file() and (REPO / "app" / "pipeline" / "README.md
 #   known    목록을 받지 못했을 때(인터넷 · 요청 한도) 이름으로 직접 받아 볼 대표 파일
 DAYS: dict[int, dict] = {
     1: {
-        "date": "10/14(수)", "when": "이미 공개돼 있습니다", "marker": None,
+        "date": "11/30(월)", "when": "이미 공개돼 있습니다", "marker": None,
         "prefixes": ("data/day1/", "labs/day1/", "data/data_dictionary.xlsx"),
         "known": (
             "data/day1/d1_buyers_raw.xlsx", "data/day1/d1_buyers_raw.csv",
@@ -84,7 +84,7 @@ DAYS: dict[int, dict] = {
         ),
     },
     2: {
-        "date": "10/15(목)", "when": "10/15(목) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d2_",
+        "date": "12/1(화)", "when": "12/1(화) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d2_",
         # workbench/day2/ · pytest.ini: 내 저장소를 1일차에 만들었어도 2일차 시작 틀(규칙 · 프롬프트 · 수집 점검 양식)이
         # 없으면 받는다(있는 파일은 덮어쓰지 않는다)
         "prefixes": (CK + "d2_", CK + "fx_krw_daily.csv", "labs/day2/", "workbench/day2/", "pytest.ini"),
@@ -94,7 +94,7 @@ DAYS: dict[int, dict] = {
                   "labs/day2/d2_excel_check.xlsx", "labs/day2/news_rows_001-050.csv", "labs/day2/news_rows_051-100.csv", "labs/day2/credit_notes/CN01_B053_ko.txt", "labs/day2/credit_notes/CN02_B040_en.txt", "labs/day2/credit_notes/credit_note_v1.md", "labs/day2/credit_notes/credit_note_score.schema.json"),
     },
     3: {
-        "date": "10/16(금)", "when": "10/16(금) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d3_",
+        "date": "12/2(수)", "when": "12/2(수) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d3_",
         # workbench/day3/: 내 저장소를 1일차에 만들었어도 오늘의 규칙 파일(rules/d3_rules.md)이 없으면 받는다(있는 파일은 덮어쓰지 않는다)
         # labs/day3/quality_gate/(8교시 시연 6의 수강생판)와 18:00 비교 기준 d3_end_scored.csv도 같은 명령이 받는다
         "prefixes": (CK + "d3_", "labs/day3/", "workbench/day3/", "data/external/fred_dexkous.csv"),
@@ -104,7 +104,7 @@ DAYS: dict[int, dict] = {
                   "labs/day3/d3_grade_banding_example.xlsx", "labs/day3/d3_grade_example.csv"),
     },
     4: {
-        "date": "10/19(월)", "when": "10/19(월) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d4_",
+        "date": "12/7(월)", "when": "12/7(월) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d4_",
         # 08:30 d4_* 체크포인트 · 14:45 기대값 테스트 2개(labs/day4/tests/) · 15:00 실습 B 파일(경보 테스트 · 참고 스크립트 · d4_report_input.json) ·
         # 18:00 d4_end_limits.xlsx(열기 시각) — 같은 명령을 다시 실행하면 새로 열린 파일만 받는다. 테스트는 작업 사본을 만들지 않는다(work_name)
         "prefixes": (CK + "d4_", "labs/day4/"),
@@ -117,7 +117,7 @@ DAYS: dict[int, dict] = {
                   "labs/day4/d4_cards_check.xlsx"),
     },
     5: {
-        "date": "10/20(화)", "when": "10/20(화) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d5_",
+        "date": "12/8(화)", "when": "12/8(화) 08:30에 열리는 시작 파일이 있습니다", "marker": CK + "d5_",
         # 08:30 d5_start.csv(열기 시각). 규정 PDF · 골든셋 · 질문 목록 · 평가 시트(rag/), 요구사항 카드 · 톤 표(labs/day5/), 기록 양식(workbench/day5/)은
         # 템플릿에 이미 들어 있다 — 내 저장소를 일찍 만들어 없는 파일이 있으면 같은 경로로 받는다(있는 파일은 덮어쓰지 않는다).
         # labs/day5/ 의 요구사항 카드 · 톤 표는 workbench/day5/data/ 에 작업 사본으로도 놓인다(실습 B2 · B4에서 이 사본을 고친다)
@@ -135,7 +135,7 @@ DAYS: dict[int, dict] = {
                   CK + "d3_start_features.csv", "labs/day5/a2_baseline_check.md", "labs/day5/b3_fx_check.md", "labs/day5/b4_tone_impact.md"),
     },
     6: {
-        "date": "10/21(수)", "when": "10/21(수) 09:28 카드 · 데이터 팩 → 11:15 → 11:30 → 13:15 자동 공개(시각마다 같은 명령을 다시 실행합니다)", "marker": CK + "d6_",
+        "date": "12/9(수)", "when": "12/9(수) 09:28 카드 · 데이터 팩 → 11:15 → 11:30 → 13:15 자동 공개(시각마다 같은 명령을 다시 실행합니다)", "marker": CK + "d6_",
         "prefixes": (CK + "d6_", "labs/day6/",
                   CK + "d4_start_scored.csv", CK + "d4_params.csv", CK + "d4_scenarios.csv", CK + "d4_open_inv.csv", CK + "d4_limit_model.xlsx"),
         "known": (CK + "d6_crisis_pack.xlsx", CK + "d6_card5_stage2.xlsx",
@@ -146,30 +146,30 @@ DAYS: dict[int, dict] = {
 
 # 목록(_index.json)을 읽지 못할 때만 쓰는 최소 '열기 시각'(UTC). 목록을 읽으면 목록이 이긴다 — 시각을 바꿀 일은 목록에서.
 OPEN_AT_FALLBACK = {
-    CK + "d2_start.xlsx": "2026-10-14T23:30:00Z",                 # 10/15 08:30 KST — 1일차 답이 들어 있다
-    CK + "d2_news_answer.csv": "2026-10-15T06:35:00Z",            # 10/15 15:35 — 골든셋
-    CK + "d3_start_features.csv": "2026-10-15T23:30:00Z",         # 10/16 08:30 — 2일차 결과
-    CK + "d3_start_scoring.csv": "2026-10-15T23:30:00Z",
-    CK + "d3_features_panel.csv": "2026-10-15T23:30:00Z",
-    "labs/day3/shap_sample_3buyers.csv": "2026-10-15T23:30:00Z",
-    CK + "d3_end_scored.csv": "2026-10-16T09:00:00Z",             # 10/16 18:00
-    CK + "d4_start_scored.csv": "2026-10-18T23:30:00Z",           # 10/19 08:30 — 3일차 결과
-    CK + "d4_limit_model.xlsx": "2026-10-18T23:30:00Z",
-    "models/": "2026-10-18T23:30:00Z",
-    "labs/day4/tests/test_limits_expected.py": "2026-10-19T05:45:00Z",   # 10/19 14:45
-    "labs/day4/tests/test_stress_expected.py": "2026-10-19T05:45:00Z",
-    "labs/day4/tests/test_ews_props.py": "2026-10-19T06:00:00Z",          # 15:00
-    "labs/day4/ews_example.py": "2026-10-19T06:00:00Z",
-    "labs/day4/make_report.py": "2026-10-19T06:00:00Z",
-    "labs/day4/check_numbers.py": "2026-10-19T06:00:00Z",
-    CK + "d4_report_input.json": "2026-10-19T06:00:00Z",
-    CK + "d4_end_limits.xlsx": "2026-10-19T09:00:00Z",            # 18:00
-    CK + "d5_start.csv": "2026-10-19T23:30:00Z",                  # 10/20 08:30 — 4일차 결과
-    "labs/day2/d2_excel_check.xlsx": "2026-10-14T23:30:00Z",         # 10/15 08:30 — 2일차 엑셀 검산본(d2_start와 같은 데이터)
-    "labs/day3/d3_grade_banding_example.xlsx": "2026-10-15T23:30:00Z",  # 10/16 08:30 — 3일차 등급 완성본
-    "labs/day3/d3_grade_example.csv": "2026-10-15T23:30:00Z",
-    "labs/day4/d4_cards_check.xlsx": "2026-10-19T05:15:00Z",         # 10/19 14:15 — 실험 카드 ⑥ ⑧ ⑨ 확인표
-    "labs/day5/b4_tone_impact.md": "2026-10-19T23:30:00Z",           # 10/20 08:30 — 5일차 톤 영향 완성본
+    CK + "d2_start.xlsx": "2026-11-30T23:30:00Z",                 # 12/1 08:30 KST — 1일차 답이 들어 있다
+    CK + "d2_news_answer.csv": "2026-12-01T06:35:00Z",            # 12/1 15:35 — 골든셋
+    CK + "d3_start_features.csv": "2026-12-01T23:30:00Z",         # 12/2 08:30 — 2일차 결과
+    CK + "d3_start_scoring.csv": "2026-12-01T23:30:00Z",
+    CK + "d3_features_panel.csv": "2026-12-01T23:30:00Z",
+    "labs/day3/shap_sample_3buyers.csv": "2026-12-01T23:30:00Z",
+    CK + "d3_end_scored.csv": "2026-12-02T09:00:00Z",             # 12/2 18:00
+    CK + "d4_start_scored.csv": "2026-12-06T23:30:00Z",           # 12/7 08:30 — 3일차 결과
+    CK + "d4_limit_model.xlsx": "2026-12-06T23:30:00Z",
+    "models/": "2026-12-06T23:30:00Z",
+    "labs/day4/tests/test_limits_expected.py": "2026-12-07T05:45:00Z",   # 12/7 14:45
+    "labs/day4/tests/test_stress_expected.py": "2026-12-07T05:45:00Z",
+    "labs/day4/tests/test_ews_props.py": "2026-12-07T06:00:00Z",          # 15:00
+    "labs/day4/ews_example.py": "2026-12-07T06:00:00Z",
+    "labs/day4/make_report.py": "2026-12-07T06:00:00Z",
+    "labs/day4/check_numbers.py": "2026-12-07T06:00:00Z",
+    CK + "d4_report_input.json": "2026-12-07T06:00:00Z",
+    CK + "d4_end_limits.xlsx": "2026-12-07T09:00:00Z",            # 18:00
+    CK + "d5_start.csv": "2026-12-07T23:30:00Z",                  # 12/8 08:30 — 4일차 결과
+    "labs/day2/d2_excel_check.xlsx": "2026-11-30T23:30:00Z",         # 12/1 08:30 — 2일차 엑셀 검산본(d2_start와 같은 데이터)
+    "labs/day3/d3_grade_banding_example.xlsx": "2026-12-01T23:30:00Z",  # 12/2 08:30 — 3일차 등급 완성본
+    "labs/day3/d3_grade_example.csv": "2026-12-01T23:30:00Z",
+    "labs/day4/d4_cards_check.xlsx": "2026-12-07T05:15:00Z",         # 12/7 14:15 — 실험 카드 ⑥ ⑧ ⑨ 확인표
+    "labs/day5/b4_tone_impact.md": "2026-12-07T23:30:00Z",           # 12/8 08:30 — 5일차 톤 영향 완성본
 }
 
 IGNORE_NAMES = {".gitkeep", ".DS_Store", "Thumbs.db", "desktop.ini"}

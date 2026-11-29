@@ -3,7 +3,7 @@ title: 6일차(수업판) 아이디어 씨앗 — 무엇을 만들까
 ---
 
 <div class="tf-hero tf-hero--sm" markdown>
-<span class="tf-eyebrow">6일차 · 수업판 해커톤 · 아이디어 씨앗 · 10/20 저녁 숙제 → 10/21 09:50 [아이디어] <span class="tf-daystate" data-tf-daystate="6"></span></span>
+<span class="tf-eyebrow">6일차 · 수업판 해커톤 · 아이디어 씨앗 · 12/8 저녁 숙제 → 12/9 09:50 [아이디어] <span class="tf-daystate" data-tf-daystate="6"></span></span>
 
 # 아이디어 씨앗 — 무엇을 만들까
 
@@ -17,7 +17,7 @@ title: 6일차(수업판) 아이디어 씨앗 — 무엇을 만들까
 </div>
 </div>
 
-!!! quote "디지털 TF 단톡방 — 10/20(화) 17:41"
+!!! quote "디지털 TF 단톡방 — 12/8(화) 17:41"
 
     **대표님** 내일은 각자 하나씩. 주제는 자유입니다.
 
@@ -33,8 +33,8 @@ title: 6일차(수업판) 아이디어 씨앗 — 무엇을 만들까
 
 1. 아래 [좋은 퀘스트의 네 조건](#good)을 읽고, [씨앗](#seeds)에서 하나 고르거나 내 불편 하나로 정합니다.
 2. [아이디어 카드](#card) 13칸 가운데 **별표(★) 다섯 칸**만 먼저 채웁니다 — 앱 이름 · 누가 · 언제 여나 · 불편(숫자 하나) · 성공의 순간.
-3. 적는 곳은 지금 쓰는 웹 저장소(`tradefin-web-…`)의 `hackathon/00_idea_card.md`나 메모 어디든 — 10/21 아침에 만드는 새 저장소의 같은 파일에 붙여 넣습니다.
-4. **10/21(수) 09:50까지** <span data-tf-link="open_chat">오픈채팅</span>에 한 줄(전날 올렸으면 고친 한 줄만 다시).
+3. 적는 곳은 지금 쓰는 웹 저장소(`tradefin-web-…`)의 `hackathon/00_idea_card.md`나 메모 어디든 — 12/9 아침에 만드는 새 저장소의 같은 파일에 붙여 넣습니다.
+4. **12/9(수) 09:50까지** <span data-tf-link="open_chat">오픈채팅</span>에 한 줄(전날 올렸으면 고친 한 줄만 다시).
 
     ```text
     [아이디어] T2-07 / 앱 이름 / 한 줄
