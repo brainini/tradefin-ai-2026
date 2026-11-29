@@ -456,8 +456,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day1_slides.pdf",
-   "size": 10414088,
-   "sha256": "37a265b0025f108db5cb9c9e0a2148041ad021da5f87b959997d8449598d47bd"
+   "size": 10414212,
+   "sha256": "cf27ed1eebd3c11befd6b0160283357ce216736a8b1a17fddbafa2a44668616e"
   },
   {
    "day": 2,
@@ -803,8 +803,8 @@
    "zip": false,
    "order": 1900,
    "path": "handouts/day2_slides.pdf",
-   "size": 11446012,
-   "sha256": "cb6181d0bcea117c6eb02ec4471cc25f030ebb5e65150ec1e7354c698b15cd59"
+   "size": 11446835,
+   "sha256": "725d65d76ca7aaab2aafc2d52a3263240fe0b2fdf05515c19bde27620864ae5c"
   },
   {
    "day": 3,
@@ -1008,8 +1008,8 @@
    "zip": false,
    "order": 1100,
    "path": "handouts/day3_slides.pdf",
-   "size": 10886616,
-   "sha256": "88046113b448b2ec6fc86d8313fb9be031c3a267de7c1380f35542709dd543cb"
+   "size": 10887136,
+   "sha256": "b1d42458c65cfa2684f04b6f318527547484582a5f631806fa4af32116f16f77"
   },
   {
    "day": 3,
